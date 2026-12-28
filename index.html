@@ -21,7 +21,7 @@ nav .w{display:flex;gap:28px;overflow-x:auto}
 nav a{flex:none;display:flex;align-items:center;min-height:52px;color:var(--mut);text-decoration:none;font-weight:500;border-bottom:3px solid transparent;border-top:3px solid transparent}
 nav a:hover{color:var(--ink)}nav a[aria-current]{color:var(--ink);border-bottom-color:var(--tab)}
 main{padding:28px 0 56px}.view[hidden]{display:none}
-.f{display:grid;grid-template-columns:2fr 1.4fr 1fr 1fr;gap:12px;margin:18px 0 12px}.f.d{grid-template-columns:2fr 1fr}
+.f{display:grid;grid-template-columns:2fr 1.4fr 1fr 1fr;gap:12px;margin:18px 0 12px}.f.d{grid-template-columns:2fr 1fr}.f.e{grid-template-columns:1fr 1fr;max-width:640px}.f.e label:first-child{grid-column:auto}
 label{font-size:14px;font-weight:500;color:var(--mut);display:block}
 input,select{display:block;width:100%;height:46px;margin-top:4px;padding:0 12px;font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--mut);border-radius:4px}
 .ar{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
@@ -52,18 +52,21 @@ footer{border-top:1px solid var(--line);padding:28px 0 96px;color:var(--mut);fon
 #chat .row{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:12px}
 #chat .send{border:1px solid var(--line);border-radius:4px;padding:0 18px;color:var(--mut);text-decoration:none;cursor:not-allowed}
 @media(max-width:820px){.r,.t .r{grid-template-columns:1fr}.f,.f.d{grid-template-columns:1fr 1fr}.f label:first-child{grid-column:1/-1}.t{grid-template-columns:1fr}.c a{min-height:44px}}
-@media(max-width:480px){.ar{display:grid;grid-template-columns:1fr 1fr}.ar button{padding:0 8px;line-height:1.25}.w{padding:0 16px}nav .w{gap:10px;justify-content:space-between}nav a{font-size:15px}.next{grid-template-columns:1fr}.next b{white-space:normal}.f label{grid-column:auto}}
+@media(max-width:480px){.ar{display:grid;grid-template-columns:1fr 1fr}.ar button{padding:0 8px;line-height:1.25}.w{padding:0 16px}nav .w{gap:18px}nav a{font-size:15px}.next{grid-template-columns:1fr}.next b{white-space:normal}.f label{grid-column:auto}}
 @media print{nav,.f,.ar,#ask,#chat,.cnt button{display:none}}
 </style></head><body>
 <header><div class="w"><div class="tab"></div><h1>Luật hành chính nhân sự đang áp dụng</h1>
 <p class="sub">Dành cho phòng khám nha khoa và doanh nghiệp văn phòng. Nội dung cập nhật đến ngày 28/12/2026. Bấm liên kết bên cạnh mỗi nội dung để mở văn bản gốc.</p>
 <div class="next" id="next"></div></div></header>
-<nav aria-label="Các phần của trang"><div class="w"><a href="#dieu-luat">Điều luật</a><a href="#thay-doi">Sắp thay đổi</a><a href="#lich">Lịch báo cáo</a><a href="#van-ban">Văn bản</a></div></nav>
+<nav aria-label="Các phần của trang"><div class="w"><a href="#dieu-luat">Điều luật</a><a href="#quyen-trach-nhiem">Quyền và trách nhiệm</a><a href="#thay-doi">Sắp thay đổi</a><a href="#lich">Lịch báo cáo</a><a href="#van-ban">Văn bản</a></div></nav>
 <main><div class="w">
 <div class="ar" id="ar" role="group" aria-label="Chọn mảng công việc"></div>
 <section class="view" id="v-dieu-luat"><h2>Điều luật theo mảng công việc</h2>
 <div class="f"><label for="q">Tìm nội dung hoặc số điều<input id="q" type="search" placeholder="Ví dụ: thai sản, điều 48" autocomplete="off"></label><label for="top">Chủ đề<select id="top"></select></label><label for="ap">Áp dụng cho<select id="ap"><option value="">Tất cả</option><option value="pk">Phòng khám</option><option value="vp">Văn phòng</option></select></label><label for="st">Hiệu lực<select id="st"><option value="">Tất cả</option><option value="1">Đang áp dụng</option><option value="0">Sắp áp dụng</option></select></label></div>
 <div class="cnt"><span id="n" role="status"></span><button id="clr" type="button" hidden>Xóa bộ lọc</button></div><div id="list"></div></section>
+<section class="view" id="v-quyen-trach-nhiem" hidden><h2>Quyền lợi và trách nhiệm</h2>
+<div class="f e"><label for="rs">Xem của<select id="rs"><option value="">Cả hai bên</option><option value="l">Người lao động</option><option value="s">Người sử dụng lao động</option></select></label><label for="rk">Loại<select id="rk"><option value="">Quyền lợi và trách nhiệm</option><option value="q">Quyền lợi</option><option value="t">Trách nhiệm</option></select></label></div>
+<div class="cnt"><span id="rn" role="status"></span></div><div id="rl"></div></section>
 <section class="view" id="v-thay-doi" hidden><h2>Thay đổi theo ngày hiệu lực</h2><div class="cnt"><span id="cn" role="status"></span></div><div id="ch"></div></section>
 <section class="view" id="v-lich" hidden><h2>Lịch báo cáo định kỳ</h2><p class="sub">Xếp theo hạn gần nhất. Cần nộp trước ngày ghi bên dưới.</p><div id="cal"></div></section>
 <section class="view" id="v-van-ban" hidden><h2>Danh mục văn bản</h2>
@@ -276,6 +279,48 @@ const P=[
 ['ph','Vi phạm về làm thêm giờ và nội quy','Làm thêm quá số giờ luật định với 1 đến 10 người: 5 đến 10 triệu đồng. Không đăng ký nội quy: 5 đến 10 triệu đồng.',0,[['n283','Điều 24 khoản 4',24],['n283','Điều 25 khoản 2',25]]],
 ['ph','Vi phạm trong khám bệnh, chữa bệnh','Mức phạt riêng của lĩnh vực y tế đã thay đổi từ 15/05/2026. Tra theo từng hành vi trong văn bản gốc.',1,[['n90','Toàn văn',0]]]
 ];
+/* [bên (l: người lao động, s: người sử dụng lao động), loại (q: quyền, t: trách nhiệm), mảng, tiêu đề, nội dung, trích dẫn, hiệu lực riêng] */
+const R=[
+['l','q','qh','Tự do chọn việc và được đối xử bình đẳng','Được tự do chọn việc làm, nơi làm việc và học nghề. Không bị phân biệt đối xử, cưỡng bức lao động hoặc quấy rối tình dục tại nơi làm việc. Không phải trả chi phí tuyển dụng.',[['bl','Điều 5',5],['bl','Điều 11',11]]],
+['l','q','cb','Được trả lương đầy đủ, đúng hạn','Lương theo thỏa thuận, phù hợp trình độ và kỹ năng, không thấp hơn lương tối thiểu. Được tự quyết việc chi tiêu lương và được nhận bảng kê mỗi lần trả lương.',[['bl','Điều 5',5],['bl','Điều 90',90],['bl','Điều 94',94],['bl','Điều 95',95]]],
+['l','q','cb','Được nghỉ và hưởng phúc lợi','Được nghỉ theo chế độ, nghỉ phép năm hưởng lương, nghỉ lễ tết, nghỉ việc riêng và hưởng phúc lợi tập thể. Khi nghỉ phép năm, được tạm ứng ít nhất bằng tiền lương của những ngày nghỉ.',[['bl','Điều 5',5],['bl','Điều 101',101],['bl','Điều 113',113]]],
+['l','q','bx','Quyền về bảo hiểm xã hội','Được cấp sổ BHXH, hưởng các chế độ, nhận thông tin đóng hằng tháng qua phương tiện điện tử. Được yêu cầu công ty thực hiện đủ trách nhiệm, được khiếu nại, tố cáo và khởi kiện.',[['bh','Điều 10',10]]],
+['l','q','se','Được làm việc trong điều kiện an toàn','Được biết về yếu tố nguy hiểm, được huấn luyện, trang bị bảo hộ, khám sức khỏe và khám bệnh nghề nghiệp. Được bố trí việc phù hợp sau khi điều trị ổn định do tai nạn lao động, bệnh nghề nghiệp.',[['at','Điều 6',6]]],
+['l','q','se','Từ chối công việc nguy hiểm','Được từ chối hoặc rời nơi làm việc khi thấy rõ nguy cơ tai nạn đe dọa nghiêm trọng tính mạng, sức khỏe, vẫn hưởng đủ lương và không bị coi là vi phạm kỷ luật. Phải báo ngay cho người quản lý trực tiếp.',[['at','Điều 6',6],['bl','Điều 5',5]]],
+['l','q','qh','Tham gia tổ chức đại diện và đối thoại','Được thành lập, gia nhập công đoàn hoặc tổ chức của người lao động tại doanh nghiệp, tham gia đối thoại, thương lượng tập thể, thực hiện quy chế dân chủ. Có quyền đình công theo quy định.',[['bl','Điều 5',5],['bl','Điều 170',170]]],
+['l','q','qh','Đơn phương chấm dứt hợp đồng','Được nghỉ việc mà không cần nêu lý do nếu báo trước đúng hạn. Một số trường hợp không cần báo trước, ví dụ không được trả đủ hoặc đúng hạn lương, bị ngược đãi, bị quấy rối tình dục tại nơi làm việc.',[['bl','Điều 35',35]]],
+['l','q','qh','Quyền của lao động nữ mang thai','Được đơn phương chấm dứt hoặc tạm hoãn hợp đồng khi cơ sở khám, chữa bệnh có thẩm quyền xác nhận làm tiếp sẽ ảnh hưởng xấu tới thai nhi. Phải thông báo cho công ty kèm xác nhận đó.',[['bl','Điều 138',138]]],
+['l','q','hc','Quyền đối với dữ liệu cá nhân','Được biết việc xử lý dữ liệu của mình, đồng ý hoặc rút lại đồng ý, xem, yêu cầu chỉnh sửa, xóa hoặc hạn chế xử lý, khiếu nại và yêu cầu bồi thường theo quy định.',[['dl','Điều 4',4]]],
+['l','q','se','Cung cấp thông tin về tai nạn tại nơi làm việc','Từ 01/03/2027, người lao động có thêm quyền cung cấp thông tin về vụ tai nạn cho cơ quan nhà nước hoặc tổ chức công đoàn.',[['l57','Sửa Điều 6',0]],'2027-03-01'],
+
+['l','t','qh','Thực hiện hợp đồng và nội quy','Làm đúng hợp đồng, thỏa ước tập thể và thỏa thuận hợp pháp khác. Chấp hành kỷ luật, nội quy và sự quản lý, điều hành, giám sát của công ty.',[['bl','Điều 5',5]]],
+['l','t','hc','Cung cấp thông tin trung thực khi ký hợp đồng','Cung cấp đúng họ tên, ngày sinh, giới tính, nơi cư trú, trình độ, xác nhận sức khỏe và thông tin khác liên quan trực tiếp đến việc ký hợp đồng mà công ty yêu cầu.',[['bl','Điều 16',16]]],
+['l','t','se','Tuân thủ quy định an toàn','Chấp hành nội quy, quy trình an toàn. Sử dụng và bảo quản phương tiện bảo hộ đã được cấp. Báo kịp thời khi phát hiện nguy cơ sự cố, tai nạn, và tham gia cấp cứu, khắc phục theo phương án hoặc lệnh của người có thẩm quyền.',[['at','Điều 6',6]]],
+['l','t','bx','Trách nhiệm về bảo hiểm xã hội','Đóng BHXH theo luật, kê khai chính xác, trung thực và theo dõi việc đóng của mình. Hoàn trả tiền đã hưởng không đúng khi có quyết định của cơ quan có thẩm quyền.',[['bh','Điều 11',11]]],
+['l','t','qh','Bồi thường khi gây thiệt hại tài sản','Thiệt hại không nghiêm trọng do sơ suất, giá trị không quá 10 tháng lương tối thiểu vùng, thì bồi thường nhiều nhất 3 tháng lương. Mức khấu trừ không quá 30% lương thực trả mỗi tháng sau bảo hiểm bắt buộc và thuế.',[['bl','Điều 129',129],['bl','Điều 102',102]]],
+['l','t','qh','Khi nghỉ việc trái luật','Không được trợ cấp thôi việc. Phải bồi thường nửa tháng lương và tiền lương của những ngày không báo trước, hoàn trả chi phí đào tạo nếu có theo hợp đồng đào tạo.',[['bl','Điều 40',40],['bl','Điều 62',62]]],
+['l','t','hc','Bảo vệ và cung cấp đúng dữ liệu cá nhân','Tự bảo vệ dữ liệu của mình, tôn trọng dữ liệu của người khác và cung cấp dữ liệu đầy đủ, chính xác theo quy định, hợp đồng hoặc khi đã đồng ý.',[['dl','Điều 4',4]]],
+
+['s','q','qh','Tuyển dụng và điều hành lao động','Được tuyển dụng, bố trí, quản lý, điều hành, giám sát lao động, khen thưởng và xử lý kỷ luật.',[['bl','Điều 6',6],['bl','Điều 11',11]]],
+['s','q','hc','Yêu cầu thông tin khi ký hợp đồng','Được yêu cầu người lao động cung cấp thông tin trung thực liên quan trực tiếp đến việc ký hợp đồng. Khi công việc liên quan bí mật kinh doanh, được thỏa thuận bằng văn bản về việc bảo mật.',[['bl','Điều 16',16],['bl','Điều 21',21]]],
+['s','q','qh','Đơn phương chấm dứt hợp đồng khi có căn cứ','Chỉ được chấm dứt trong các trường hợp luật liệt kê, ví dụ thường xuyên không hoàn thành công việc theo quy chế đánh giá hoặc tự ý bỏ việc từ 5 ngày làm việc liên tục, và phải báo trước nếu luật yêu cầu.',[['bl','Điều 36',36]]],
+['s','q','qh','Yêu cầu bồi thường thiệt hại','Được yêu cầu người lao động bồi thường khi làm hư hỏng, làm mất tài sản. Khi quyết định mức bồi thường, phải xét lỗi, thiệt hại thực tế và hoàn cảnh của người lao động.',[['bl','Điều 129',129],['bl','Điều 130',130]]],
+['s','q','qh','Thương lượng và tham gia tổ chức đại diện','Được gia nhập tổ chức đại diện người sử dụng lao động, yêu cầu thương lượng để ký thỏa ước tập thể, tham gia giải quyết tranh chấp và đóng cửa tạm thời nơi làm việc theo quy định.',[['bl','Điều 6',6]]],
+['s','q','se','Yêu cầu chấp hành quy định an toàn','Được yêu cầu người lao động chấp hành nội quy, quy trình an toàn, khen thưởng hoặc kỷ luật theo kết quả thực hiện, và huy động người lao động tham gia ứng cứu khẩn cấp.',[['at','Điều 7',7]]],
+['s','q','bx','Quyền về bảo hiểm xã hội','Được từ chối yêu cầu không đúng luật BHXH, tạm dừng đóng khi đủ điều kiện, được cơ quan BHXH hướng dẫn thủ tục, được khiếu nại, tố cáo và khởi kiện.',[['bh','Điều 12',12]]],
+
+['s','t','qh','Thực hiện hợp đồng và tôn trọng người lao động','Làm đúng hợp đồng, thỏa ước và thỏa thuận hợp pháp. Tôn trọng danh dự, nhân phẩm, không phân biệt đối xử hoặc cưỡng bức lao động, và có giải pháp phòng, chống quấy rối tình dục.',[['bl','Điều 6',6],['bl','Điều 8',8]]],
+['s','t','hc','Cung cấp thông tin trung thực khi ký hợp đồng','Nêu đúng về công việc, địa điểm, điều kiện làm việc, giờ làm, giờ nghỉ, an toàn, lương, cách trả lương, bảo hiểm và vấn đề khác liên quan trực tiếp mà người lao động yêu cầu.',[['bl','Điều 16',16]]],
+['s','t','hc','Những việc không được làm khi ký hợp đồng','Không giữ bản chính giấy tờ tùy thân, văn bằng, chứng chỉ. Không yêu cầu đặt cọc tiền hoặc tài sản để bảo đảm thực hiện hợp đồng. Không buộc làm việc để trả nợ cho công ty.',[['bl','Điều 17',17]]],
+['s','t','cb','Trả lương trực tiếp, đầy đủ, đúng hạn','Không can thiệp vào việc chi tiêu lương của người lao động. Chỉ được khấu trừ lương để bồi thường thiệt hại tài sản, tối đa 30% lương thực trả mỗi tháng sau bảo hiểm bắt buộc và thuế.',[['bl','Điều 94',94],['bl','Điều 102',102]]],
+['s','t','bx','Đóng bảo hiểm và làm hồ sơ cho người lao động','Đăng ký, đóng đủ BHXH, lập hồ sơ hưởng chế độ và phối hợp xác nhận thời gian đóng khi nghỉ việc. Bồi thường nếu không đóng hoặc đóng thiếu gây thiệt hại cho người lao động.',[['bh','Điều 13',13]]],
+['s','t','se','Bảo đảm an toàn, vệ sinh lao động','Huấn luyện, trang bị bảo hộ, chăm sóc sức khỏe, bố trí người làm công tác an toàn, khai báo và báo cáo tai nạn. Không buộc người lao động làm tiếp khi nguy cơ nghiêm trọng chưa được khắc phục.',[['at','Điều 7',7]]],
+['s','t','qh','Đối thoại và thực hiện quy chế dân chủ','Thiết lập cơ chế đối thoại, trao đổi với người lao động và tổ chức đại diện. Không phân biệt đối xử vì người lao động tham gia tổ chức đại diện.',[['bl','Điều 6',6],['bl','Điều 63',63],['bl','Điều 175',175]]],
+['s','t','qh','Đào tạo và nâng cao tay nghề','Đào tạo, đào tạo lại, bồi dưỡng kỹ năng để duy trì hoặc chuyển đổi việc làm cho người lao động. Khi công ty chi trả đào tạo nâng cao, hai bên phải ký hợp đồng đào tạo nghề.',[['bl','Điều 6',6],['bl','Điều 62',62]]],
+['s','t','qh','Khi chấm dứt hợp đồng trái luật','Phải nhận người lao động trở lại, trả lương và đóng bảo hiểm cho những ngày không được làm việc, và trả thêm ít nhất 2 tháng lương. Nếu người lao động không trở lại, còn phải trả trợ cấp thôi việc.',[['bl','Điều 41',41]]],
+['s','t','hc','Bảo vệ dữ liệu của ứng viên và nhân viên','Chỉ thu thập thông tin phục vụ tuyển dụng và có sự đồng ý của ứng viên. Xóa dữ liệu khi không tuyển hoặc khi chấm dứt hợp đồng, trừ khi có thỏa thuận hoặc luật quy định khác. Phải cho nhân viên biết nếu giám sát bằng công nghệ.',[['dl','Điều 25',25]]],
+['s','t','se','Không cản trở việc huấn luyện an toàn','Từ 01/03/2027, luật quy định rõ công ty phải tổ chức huấn luyện và không được cản trở người lao động tham gia huấn luyện an toàn.',[['l57','Sửa Điều 7',0]],'2027-03-01']
+];
 const CH=[
 ['2027-01-01',[['Lương tối thiểu Vùng I tăng lên 5.700.000 đồng/tháng và 27.400 đồng/giờ','n399',0],['Áp dụng danh mục mới về công việc có yêu cầu nghiêm ngặt về an toàn, có công việc khám, chữa bệnh','t27',1]]],
 ['2027-01-15',[['Áp dụng quy định mới về hồ sơ sức khỏe, người sơ cứu và túi sơ cứu','t58',0]]],
@@ -310,7 +355,7 @@ P.forEach(p=>{p.f=p[5]||p[4].map(c=>DOCS[c[0]][2]).sort()[0];p.s=nf([p[1],p[2],T
 let area='';
 const tops=()=>{const o=$('top').value,l=area?AR[area][2]:Object.keys(AR).flatMap(k=>AR[k][2]);$('top').innerHTML='<option value="">Tất cả</option>'+l.map(k=>`<option value="${k}">${TOP[k]}</option>`).join('');$('top').value=l.includes(o)?o:''};
 $('ar').innerHTML=[['','Tất cả'],...Object.entries(AR).map(([k,a])=>[k,a[0]])].map(([k,n])=>`<button type="button" data-a="${k}">${n}</button>`).join('');
-const DS={};Object.keys(DOCS).forEach(k=>DS[k]=new Set([da(k)]));P.forEach(p=>p[4].forEach(c=>DS[c[0]].add(TA[p[0]])));
+const DS={};Object.keys(DOCS).forEach(k=>DS[k]=new Set([da(k)]));P.forEach(p=>p[4].forEach(c=>DS[c[0]].add(TA[p[0]])));R.forEach(x=>x[5].forEach(c=>DS[c[0]].add(x[2])));
 P.forEach(p=>p.s+=' '+nf(AR[TA[p[0]]][0].replace('&amp;','&')));
 /* số phải khớp trọn, để "điều 14" không ra "điều 145" */
 const hit=(s,q)=>nf(q).trim().split(/\s+/).every(w=>/^\d+$/.test(w)?new RegExp('(^|\\D)'+w+'(\\D|$)').test(s):s.includes(w))&&(!/dieu \d+/.test(nf(q))||new RegExp(nf(q).match(/dieu \d+/)[0]+'(\\D|$)').test(s));
@@ -331,7 +376,11 @@ const drawL=()=>{$('cal').innerHTML=cal.filter(({c})=>!area||ia(c[5][0])===area)
 const nx=CH.find(c=>c[0]>iso);
 const nr=[[cal[0].d,`<b>Trước ${fd(cal[0].d)}</b><span>${cal[0].c[2]}. <a href="#lich">Xem lịch báo cáo</a></span>`]];if(nx)nr.push([new Date(nx[0]+'T00:00'),`<b>Từ ${dm(nx[0])}</b><span>${nx[1][0][0]}. <a href="#thay-doi">Xem các thay đổi</a></span>`]);
 $('next').innerHTML=nr.sort((a,b)=>a[0]-b[0]).map(x=>x[1]).join('');
-['q','top','ap','st'].forEach(i=>$(i).addEventListener('input',draw));const setA=k=>{area=AR[k]?k:'';document.querySelectorAll('#ar button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.a===area));tops();draw();drawD();drawC();drawL()};
+['q','top','ap','st'].forEach(i=>$(i).addEventListener('input',draw));const drawR=()=>{const a=$('rs').value,k=$('rk').value,r=R.filter(x=>(!a||x[0]===a)&&(!k||x[1]===k)&&(!area||x[2]===area));
+$('rn').textContent=r.length+' nội dung';
+$('rl').innerHTML=[['l','Người lao động'],['s','Người sử dụng lao động (công ty)']].map(([w,n])=>{const y=r.filter(x=>x[0]===w);return y.length?`<div class="g"><h2>${n}</h2>${[['q','Quyền lợi'],['t','Trách nhiệm']].map(([t,m])=>{const z=y.filter(x=>x[1]===t);return z.length?`<h3 class="k">${m}</h3>`+z.map(x=>`<article class="r"><div><h4>${x[3]}</h4><p>${x[4]}</p><div class="m">${stat(x[6]||x[5].map(c=>DOCS[c[0]][2]).sort()[0])}<span>${AR[x[2]][0]}</span></div></div>${cites(x[5])}</article>`).join(''):''}).join('')}</div>`:''}).join('')||'<p class="none">Phần này chưa có nội dung cho mảng đang chọn. Bấm “Tất cả” để xem đủ.</p>'};
+['rs','rk'].forEach(i=>$(i).addEventListener('input',drawR));
+const setA=k=>{area=AR[k]?k:'';document.querySelectorAll('#ar button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.a===area));tops();draw();drawD();drawC();drawL();drawR()};
 $('ar').addEventListener('click',e=>{const b=e.target.closest('button');if(b)setA(b.dataset.a)});
 ['dq','ds'].forEach(i=>$(i).addEventListener('input',drawD));
 $('clr').addEventListener('click',()=>{['q','top','ap','st'].forEach(i=>$(i).value='');setA('');$('q').focus()});
@@ -340,9 +389,9 @@ const box=$('chat'),ask=$('ask'),shut=f=>{box.close();ask.hidden=false;ask.setAt
 ask.addEventListener('click',()=>{box.show();ask.hidden=true;ask.setAttribute('aria-expanded','true');$('chat-x').focus()});
 $('chat-x').addEventListener('click',()=>shut(true));box.addEventListener('keydown',e=>{if(e.key==='Escape')shut(true)});
 $('chat-s').addEventListener('click',()=>{shut(false);if($('v-dieu-luat').hidden){location.hash='dieu-luat';go()}$('q').focus()});
-const V=['dieu-luat','thay-doi','lich','van-ban'];
-const go=e=>{const h=location.hash.slice(1),v=V.includes(h)?h:V[0];V.forEach(x=>$('v-'+x).hidden=x!==v);document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));if(e){const n=document.querySelector('nav');if(scrollY>n.offsetTop)scrollTo(0,document.querySelector('header').offsetHeight)}};
+const V=['dieu-luat','quyen-trach-nhiem','thay-doi','lich','van-ban'];
+const go=e=>{const h=location.hash.slice(1),v=V.includes(h)?h:V[0];V.forEach(x=>$('v-'+x).hidden=x!==v);document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+v?(a.setAttribute('aria-current','page'),a.parentNode.scrollLeft=a.offsetLeft-a.parentNode.offsetLeft-60):a.removeAttribute('aria-current'));if(e){const n=document.querySelector('nav');if(scrollY>n.offsetTop)scrollTo(0,document.querySelector('header').offsetHeight)}};
 addEventListener('hashchange',go);
-const F=['q','top','ap','st','dq','ds'],start=s=>{setA(s&&s.area||'');if(s){F.forEach(i=>{if(s[i]!=null)$(i).value=s[i]});draw();drawD()}go()};
+const F=['q','top','ap','st','dq','ds','rs','rk'],start=s=>{setA(s&&s.area||'');if(s){F.forEach(i=>{if(s[i]!=null)$(i).value=s[i]});draw();drawD();drawR()}go()};
 start();
 }</script></body></html>
