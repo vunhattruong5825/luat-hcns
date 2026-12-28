@@ -21,9 +21,13 @@ nav .w{display:flex;gap:28px;overflow-x:auto}
 nav a{flex:none;display:flex;align-items:center;min-height:52px;color:var(--mut);text-decoration:none;font-weight:500;border-bottom:3px solid transparent;border-top:3px solid transparent}
 nav a:hover{color:var(--ink)}nav a[aria-current]{color:var(--ink);border-bottom-color:var(--tab)}
 main{padding:28px 0 56px}.view[hidden]{display:none}
-.f{display:grid;grid-template-columns:2fr 1.4fr 1fr 1fr;gap:12px;margin:18px 0 12px}.f.d{grid-template-columns:2fr 1.4fr 1fr}
+.f{display:grid;grid-template-columns:2fr 1.4fr 1fr 1fr;gap:12px;margin:18px 0 12px}.f.d{grid-template-columns:2fr 1fr}
 label{font-size:14px;font-weight:500;color:var(--mut);display:block}
 input,select{display:block;width:100%;height:46px;margin-top:4px;padding:0 12px;font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--mut);border-radius:4px}
+.ar{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+.ar button{color:var(--ink);text-decoration:none;border:1px solid var(--mut);border-radius:4px;padding:0 14px;font-weight:500}
+.ar button:hover{border-color:var(--ink);background:var(--panel)}.ar button[aria-pressed=true]{background:var(--on);border-color:var(--on);color:var(--onink)}
+.g .sub{margin:10px 0 0}.g h3.k{font:600 19px/1.35 "Source Serif 4",Georgia,serif;margin-top:26px;padding-bottom:8px;border-bottom:1px solid var(--mut)}h4{font-size:17px;font-weight:600;line-height:1.4;margin:0}
 .cnt{color:var(--mut);font-size:15px;display:flex;gap:16px;align-items:center;min-height:44px}
 button{font:inherit;color:var(--link);background:none;border:0;padding:0 4px;min-height:44px;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
 .g{margin-top:32px}.g h2{padding-bottom:10px;border-bottom:2px solid var(--ink)}
@@ -40,21 +44,22 @@ button{font:inherit;color:var(--link);background:none;border:0;padding:0 4px;min
 footer{border-top:1px solid var(--line);padding:28px 0 48px;color:var(--mut);font-size:15px}footer h2{font-size:20px;color:var(--ink);margin-bottom:8px}footer p{max-width:75ch}footer p+p{margin-top:8px}
 .none{padding:32px 0}
 @media(max-width:820px){.r,.t .r{grid-template-columns:1fr}.f,.f.d{grid-template-columns:1fr 1fr}.f label:first-child{grid-column:1/-1}.t{grid-template-columns:1fr}.c a{min-height:44px}}
-@media(max-width:480px){.w{padding:0 16px}nav .w{gap:10px;justify-content:space-between}nav a{font-size:15px}.next{grid-template-columns:1fr}.next b{white-space:normal}.f label{grid-column:auto}}
-@media print{nav,.f,.cnt button{display:none}}
+@media(max-width:480px){.ar{display:grid;grid-template-columns:1fr 1fr}.ar button{padding:0 8px;line-height:1.25}.w{padding:0 16px}nav .w{gap:10px;justify-content:space-between}nav a{font-size:15px}.next{grid-template-columns:1fr}.next b{white-space:normal}.f label{grid-column:auto}}
+@media print{nav,.f,.ar,.cnt button{display:none}}
 </style></head><body>
 <header><div class="w"><div class="tab"></div><h1>Luật hành chính nhân sự đang áp dụng</h1>
 <p class="sub">Dành cho phòng khám nha khoa và doanh nghiệp văn phòng. Nội dung cập nhật đến ngày 28/12/2026. Bấm liên kết bên cạnh mỗi nội dung để mở văn bản gốc.</p>
 <div class="next" id="next"></div></div></header>
 <nav aria-label="Các phần của trang"><div class="w"><a href="#dieu-luat">Điều luật</a><a href="#thay-doi">Sắp thay đổi</a><a href="#lich">Lịch báo cáo</a><a href="#van-ban">Văn bản</a></div></nav>
 <main><div class="w">
-<section class="view" id="v-dieu-luat"><h2>Điều luật theo chủ đề</h2>
+<div class="ar" id="ar" role="group" aria-label="Chọn mảng công việc"></div>
+<section class="view" id="v-dieu-luat"><h2>Điều luật theo mảng công việc</h2>
 <div class="f"><label for="q">Tìm nội dung hoặc số điều<input id="q" type="search" placeholder="Ví dụ: thai sản, điều 48" autocomplete="off"></label><label for="top">Chủ đề<select id="top"></select></label><label for="ap">Áp dụng cho<select id="ap"><option value="">Tất cả</option><option value="pk">Phòng khám</option><option value="vp">Văn phòng</option></select></label><label for="st">Hiệu lực<select id="st"><option value="">Tất cả</option><option value="1">Đang áp dụng</option><option value="0">Sắp áp dụng</option></select></label></div>
 <div class="cnt"><span id="n" role="status"></span><button id="clr" type="button" hidden>Xóa bộ lọc</button></div><div id="list"></div></section>
-<section class="view" id="v-thay-doi" hidden><h2>Thay đổi theo ngày hiệu lực</h2><div id="ch"></div></section>
+<section class="view" id="v-thay-doi" hidden><h2>Thay đổi theo ngày hiệu lực</h2><div class="cnt"><span id="cn" role="status"></span></div><div id="ch"></div></section>
 <section class="view" id="v-lich" hidden><h2>Lịch báo cáo định kỳ</h2><p class="sub">Xếp theo hạn gần nhất. Cần nộp trước ngày ghi bên dưới.</p><div id="cal"></div></section>
 <section class="view" id="v-van-ban" hidden><h2>Danh mục văn bản</h2>
-<div class="f d"><label for="dq">Tìm số hiệu hoặc tên<input id="dq" type="search" placeholder="Ví dụ: 145/2020" autocomplete="off"></label><label for="dt">Nhóm<select id="dt"></select></label><label for="ds">Hiệu lực<select id="ds"><option value="">Tất cả</option><option value="1">Đang hiệu lực</option><option value="0">Sắp có hiệu lực</option></select></label></div>
+<div class="f d"><label for="dq">Tìm số hiệu hoặc tên<input id="dq" type="search" placeholder="Ví dụ: 145/2020" autocomplete="off"></label><label for="ds">Hiệu lực<select id="ds"><option value="">Tất cả</option><option value="1">Đang hiệu lực</option><option value="0">Sắp có hiệu lực</option></select></label></div>
 <div class="cnt"><span id="dn" role="status"></span></div><div id="docs"></div></section>
 </div></main>
 <footer><div class="w"><h2>Lưu ý khi sử dụng</h2>
@@ -126,21 +131,33 @@ dl:['Luật Bảo vệ dữ liệu cá nhân 91/2025/QH15','Dữ liệu nhân vi
 n356:['Nghị định 356/2025/NĐ-CP','Nhân sự bảo vệ dữ liệu, hồ sơ đánh giá tác động','2026-01-01','dl',0,T+'Quyen-dan-su/Nghi-dinh-356-2025-ND-CP-huong-dan-Luat-Bao-ve-du-lieu-ca-nhan-687428.aspx',g(216387)],
 lt:['Luật Lưu trữ 33/2024/QH15','Quản lý, lưu trữ hồ sơ, tài liệu','2025-07-01','dl',2,T+'bo-may-hanh-chinh/Luat-Luu-tru-2024-545181.aspx',g(211191),'Có sửa đổi từ 01/03/2027']
 };
-const TOP={hd:'Hợp đồng và thử việc',cn:'Chấm dứt hợp đồng',lu:'Tiền lương',tg:'Giờ làm và nghỉ phép',kl:'Nội quy và kỷ luật',nu:'Lao động nữ và thai sản',bh:'Bảo hiểm và công đoàn',tx:'Thuế thu nhập cá nhân',at:'An toàn, sức khỏe lao động',pc:'Phòng cháy, chữa cháy',bx:'An toàn bức xạ',kb:'Khám bệnh, chữa bệnh',dl:'Dữ liệu cá nhân',ph:'Mức phạt'};
-const DTOP={ld:'Lao động và công đoàn',lu:'Tiền lương',bh:'Bảo hiểm',tx:'Thuế thu nhập cá nhân',at:'An toàn, sức khỏe lao động',pc:'Phòng cháy, chữa cháy',bx:'An toàn bức xạ',kb:'Khám bệnh, chữa bệnh',dl:'Dữ liệu và lưu trữ'};
+const TOP={hs:'Hợp đồng và hồ sơ lao động',hd:'Hợp đồng và thử việc',cn:'Chấm dứt hợp đồng',lu:'Tiền lương',tg:'Giờ làm và nghỉ phép',kl:'Kỷ luật lao động',nu:'Bảo vệ lao động nữ',ts:'Thai sản',bh:'Bảo hiểm và công đoàn',tx:'Thuế thu nhập cá nhân',at:'An toàn, sức khỏe lao động',pc:'Phòng cháy, chữa cháy',bx:'An toàn bức xạ',kb:'Khám bệnh, chữa bệnh',dl:'Dữ liệu cá nhân',ph:'Mức phạt'};
+/* mảng công việc: [tên, mô tả, chủ đề] */
+const AR={
+cb:['C&amp;B','Lương, thưởng, giờ làm, nghỉ phép và thuế thu nhập cá nhân',['lu','tg','tx']],
+bx:['BHXH','Bảo hiểm xã hội, y tế, thất nghiệp, thai sản và kinh phí công đoàn',['bh','ts']],
+hc:['Hành chính','Hợp đồng, hồ sơ, nội quy, văn bản lao động và dữ liệu cá nhân',['hs','dl']],
+qh:['Quan hệ lao động','Thử việc, thay đổi công việc, nghỉ việc và kỷ luật',['hd','cn','kl','nu']],
+se:['HSE','An toàn lao động, sức khỏe, phòng cháy và bức xạ',['at','pc','bx']],
+pk:['Pháp lý phòng khám','Giấy phép, hành nghề, kiểm soát nhiễm khuẩn và chất thải y tế',['kb']],
+ph:['Mức phạt','Xử phạt vi phạm hành chính',['ph']]};
+const TA={};Object.entries(AR).forEach(([k,a])=>a[2].forEach(t=>TA[t]=k));
+/* mảng chính của từng văn bản */
+const DA={ld:'qh',lu:'cb',bh:'bx',tx:'cb',at:'se',pc:'se',bx:'se',kb:'pk',dl:'hc'},DX={ds:'bx',n318:'hc',t10:'hc',n337:'hc',t08:'hc',cd:'bx',n105cd:'bx',n283:'ph'};
+const da=k=>DX[k]||DA[DOCS[k][3]],IA={l52:'cb',n145:'hc'},ia=k=>IA[k]||da(k);
 /* [chủ đề, tiêu đề, nội dung, áp dụng, [[văn bản, 'Điều..', số điều]], hiệu lực riêng, nguồn thứ cấp] */
 const P=[
-['hd','Hình thức hợp đồng lao động','Ký bằng văn bản, mỗi bên giữ một bản. Hợp đồng điện tử có giá trị như văn bản. Chỉ được giao kết bằng lời nói khi thời hạn dưới 1 tháng, trừ một số trường hợp luật quy định.',0,[['bl','Điều 14',14]]],
-['hd','Nội dung bắt buộc của hợp đồng','Ghi rõ thông tin hai bên, công việc và địa điểm, thời hạn, mức lương, phụ cấp và khoản bổ sung, nâng lương, giờ làm và nghỉ, bảo hộ, bảo hiểm, đào tạo.',0,[['bl','Điều 21',21],['t10','Điều 3',3]]],
+['hs','Hình thức hợp đồng lao động','Ký bằng văn bản, mỗi bên giữ một bản. Hợp đồng điện tử có giá trị như văn bản. Chỉ được giao kết bằng lời nói khi thời hạn dưới 1 tháng, trừ một số trường hợp luật quy định.',0,[['bl','Điều 14',14]]],
+['hs','Nội dung bắt buộc của hợp đồng','Ghi rõ thông tin hai bên, công việc và địa điểm, thời hạn, mức lương, phụ cấp và khoản bổ sung, nâng lương, giờ làm và nghỉ, bảo hộ, bảo hiểm, đào tạo.',0,[['bl','Điều 21',21],['t10','Điều 3',3]]],
 ['hd','Loại và thời hạn hợp đồng','Hợp đồng xác định thời hạn tối đa 36 tháng và chỉ được ký thêm một lần, trừ một số trường hợp luật quy định. Hết hạn mà người lao động vẫn làm việc thì phải ký mới trong 30 ngày, nếu không sẽ thành hợp đồng không xác định thời hạn.',0,[['bl','Điều 20',20]]],
 ['hd','Thời gian thử việc','Tối đa 180 ngày với người quản lý doanh nghiệp, 60 ngày với việc cần trình độ cao đẳng trở lên, 30 ngày với việc cần trình độ trung cấp hoặc nhân viên nghiệp vụ, 6 ngày làm việc với việc khác. Không thử việc với hợp đồng dưới 1 tháng.',0,[['bl','Điều 24',24],['bl','Điều 25',25]]],
 ['hd','Lương thử việc và kết thúc thử việc','Lương thử việc ít nhất bằng 85% lương của công việc đó. Hết thử việc, công ty phải thông báo kết quả. Trong thời gian thử việc, mỗi bên có thể hủy mà không cần báo trước.',0,[['bl','Điều 26',26],['bl','Điều 27',27]]],
 ['hd','Chuyển người lao động làm việc khác','Không quá 60 ngày làm việc cộng dồn trong 1 năm, trừ khi người lao động đồng ý bằng văn bản. Báo trước ít nhất 3 ngày làm việc. Lương công việc mới thấp hơn thì giữ lương cũ 30 ngày làm việc, sau đó ít nhất bằng 85% lương cũ và không dưới lương tối thiểu.',0,[['bl','Điều 29',29]]],
-['hd','Sổ quản lý lao động','Lập sổ bằng giấy hoặc điện tử trong 30 ngày kể từ ngày bắt đầu hoạt động, và xuất trình khi cơ quan có thẩm quyền yêu cầu.',0,[['bl','Điều 12',12],['n145','Điều 3',3]]],
-['hd','Đăng ký thông tin lao động','Đăng ký và điều chỉnh thông tin lao động được làm cùng hồ sơ BHXH, áp dụng từ 01/07/2026.',0,[['n318','Điều 5',5],['n318','Điều 7',7]]],
-['hd','Hợp đồng lao động điện tử','Công ty ký hợp đồng điện tử phải dùng nền tảng đáp ứng điều kiện của nghị định. Từ 01/01/2027 cần đáp ứng đủ Điều 6.',2,[['n337','Điều 6',6],['t08','Toàn văn',0]],0,1],
+['hs','Sổ quản lý lao động','Lập sổ bằng giấy hoặc điện tử trong 30 ngày kể từ ngày bắt đầu hoạt động, và xuất trình khi cơ quan có thẩm quyền yêu cầu.',0,[['bl','Điều 12',12],['n145','Điều 3',3]]],
+['hs','Đăng ký thông tin lao động','Đăng ký và điều chỉnh thông tin lao động được làm cùng hồ sơ BHXH, áp dụng từ 01/07/2026.',0,[['n318','Điều 5',5],['n318','Điều 7',7]]],
+['hs','Hợp đồng lao động điện tử','Công ty ký hợp đồng điện tử phải dùng nền tảng đáp ứng điều kiện của nghị định. Từ 01/01/2027 cần đáp ứng đủ Điều 6.',2,[['n337','Điều 6',6],['t08','Toàn văn',0]],0,1],
 ['hd','Người lao động nước ngoài','Khi tuyển người nước ngoài, phải kiểm tra điều kiện và thủ tục giấy phép lao động theo nghị định mới, áp dụng từ 05/12/2026.',2,[['n393','Toàn văn',0]]],
-['hd','Đối thoại, hội nghị người lao động và quy chế dân chủ','Đối thoại định kỳ ít nhất 1 năm một lần, khi một bên yêu cầu và khi có vụ việc. Gửi nội dung trước ít nhất 5 ngày làm việc và công bố nội dung chính trong 3 ngày làm việc sau khi kết thúc. Tổ chức hội nghị người lao động hằng năm và ban hành quy chế dân chủ.',0,[['bl','Điều 63',63],['n145','Điều 39',39],['n145','Điều 47',47],['n145','Điều 48',48]]],
+['hs','Đối thoại, hội nghị người lao động và quy chế dân chủ','Đối thoại định kỳ ít nhất 1 năm một lần, khi một bên yêu cầu và khi có vụ việc. Gửi nội dung trước ít nhất 5 ngày làm việc và công bố nội dung chính trong 3 ngày làm việc sau khi kết thúc. Tổ chức hội nghị người lao động hằng năm và ban hành quy chế dân chủ.',0,[['bl','Điều 63',63],['n145','Điều 39',39],['n145','Điều 47',47],['n145','Điều 48',48]]],
 
 ['cn','Thời hạn báo trước khi đơn phương chấm dứt','Ít nhất 45 ngày với hợp đồng không xác định thời hạn, 30 ngày với hợp đồng từ 12 đến 36 tháng, 3 ngày làm việc với hợp đồng dưới 12 tháng. Công ty chỉ được đơn phương chấm dứt khi có căn cứ luật định.',0,[['bl','Điều 35',35],['bl','Điều 36',36]]],
 ['cn','Báo trước đối với người quản lý doanh nghiệp','Ít nhất 120 ngày với hợp đồng không xác định thời hạn hoặc từ 12 tháng trở lên, và ít nhất một phần tư thời hạn với hợp đồng dưới 12 tháng.',0,[['n145','Điều 7',7]]],
@@ -167,7 +184,7 @@ const P=[
 ['tg','Nghỉ phép năm','Đủ 12 tháng làm việc được 12 ngày, 14 ngày với việc nặng nhọc, độc hại, 16 ngày với việc đặc biệt nặng nhọc, độc hại. Cứ đủ 5 năm được thêm 1 ngày. Khi thôi việc hoặc mất việc mà chưa nghỉ hết thì được trả lương cho ngày chưa nghỉ.',0,[['bl','Điều 113',113],['bl','Điều 114',114],['n145','Điều 66',66]]],
 ['tg','Nghỉ việc riêng','Hưởng nguyên lương 3 ngày khi kết hôn, 1 ngày khi con kết hôn, 3 ngày khi cha mẹ, vợ chồng hoặc con mất. Nghỉ 1 ngày không lương khi ông bà, anh chị em ruột mất hoặc cha mẹ, anh chị em ruột kết hôn.',0,[['bl','Điều 115',115]]],
 
-['kl','Nội quy lao động','Công ty có từ 10 người lao động phải có nội quy bằng văn bản và nộp hồ sơ đăng ký trong 10 ngày kể từ ngày ban hành.',0,[['bl','Điều 118',118],['bl','Điều 119',119]]],
+['hs','Nội quy lao động','Công ty có từ 10 người lao động phải có nội quy bằng văn bản và nộp hồ sơ đăng ký trong 10 ngày kể từ ngày ban hành.',0,[['bl','Điều 118',118],['bl','Điều 119',119]]],
 ['kl','Hình thức và nguyên tắc kỷ luật','Có bốn hình thức: khiển trách, kéo dài thời hạn nâng lương không quá 6 tháng, cách chức, sa thải. Mỗi hành vi chỉ áp dụng một hình thức. Cấm phạt tiền hoặc cắt lương thay cho kỷ luật.',0,[['bl','Điều 122',122],['bl','Điều 124',124],['bl','Điều 127',127]]],
 ['kl','Thời hiệu và họp xử lý kỷ luật','Thời hiệu là 6 tháng, hoặc 12 tháng với vi phạm liên quan tài chính, tài sản, bí mật công nghệ và kinh doanh. Thông báo họp cho các bên trước ít nhất 5 ngày làm việc.',0,[['bl','Điều 123',123],['n145','Điều 70',70]]],
 ['kl','Sa thải','Chỉ áp dụng cho các hành vi luật liệt kê, ví dụ trộm cắp, đánh bạc, cố ý gây thương tích, sử dụng ma túy tại nơi làm việc, quấy rối tình dục tại nơi làm việc được quy định trong nội quy, hoặc tự ý bỏ việc 5 ngày cộng dồn trong 30 ngày hay 20 ngày trong 365 ngày.',0,[['bl','Điều 125',125]]],
@@ -175,10 +192,10 @@ const P=[
 
 ['nu','Bảo vệ lao động nữ mang thai và nuôi con nhỏ','Không bố trí làm đêm, làm thêm giờ, đi công tác xa khi mang thai từ tháng thứ 7 hoặc nuôi con dưới 12 tháng tuổi, trừ khi người nuôi con nhỏ đồng ý. Không sa thải hoặc đơn phương chấm dứt vì lý do kết hôn, mang thai, nghỉ thai sản, nuôi con dưới 12 tháng tuổi.',0,[['bl','Điều 137',137]]],
 ['nu','Nghỉ trong giờ làm của lao động nữ','Nghỉ 30 phút một ngày trong thời gian hành kinh, ít nhất 3 ngày làm việc một tháng. Nghỉ 60 phút một ngày khi nuôi con dưới 12 tháng tuổi. Vẫn hưởng đủ lương.',0,[['bl','Điều 137',137],['n145','Điều 80',80]]],
-['nu','Thời gian nghỉ thai sản','Sinh con được nghỉ 6 tháng, sinh con thứ hai được nghỉ 7 tháng từ 01/07/2026. Có thể đi làm sớm sau khi nghỉ ít nhất 4 tháng, nếu có xác nhận sức khỏe và công ty đồng ý.',0,[['bl','Điều 139',139],['ds','Điều 14 và 29',14]]],
-['nu','Lao động nam nghỉ khi vợ sinh con','Nghỉ 5 ngày làm việc khi sinh thường, 7 ngày khi phẫu thuật hoặc sinh con dưới 32 tuần. Vợ sinh con thứ hai thì được 10 ngày làm việc từ 01/07/2026.',0,[['bh','Điều 53',53],['ds','Điều 29',29]]],
-['nu','Điều kiện và mức hưởng thai sản','Đóng BHXH bắt buộc từ đủ 6 tháng trong 12 tháng liền kề trước khi sinh. Mức hưởng một tháng bằng 100% bình quân lương đóng BHXH của 6 tháng gần nhất. Trợ cấp một lần bằng 2 lần mức tham chiếu cho mỗi con.',0,[['bh','Điều 50',50],['bh','Điều 58',58],['bh','Điều 59',59]]],
-['nu','Khám thai, sảy thai','Khám thai tối đa 5 lần, mỗi lần không quá 2 ngày. Khi sảy thai hoặc phá thai, được nghỉ tối đa 10, 20, 40 hoặc 50 ngày tùy tuổi thai.',0,[['bh','Điều 51',51],['bh','Điều 52',52]]],
+['ts','Thời gian nghỉ thai sản','Sinh con được nghỉ 6 tháng, sinh con thứ hai được nghỉ 7 tháng từ 01/07/2026. Có thể đi làm sớm sau khi nghỉ ít nhất 4 tháng, nếu có xác nhận sức khỏe và công ty đồng ý.',0,[['bl','Điều 139',139],['ds','Điều 14 và 29',14]]],
+['ts','Lao động nam nghỉ khi vợ sinh con','Nghỉ 5 ngày làm việc khi sinh thường, 7 ngày khi phẫu thuật hoặc sinh con dưới 32 tuần. Vợ sinh con thứ hai thì được 10 ngày làm việc từ 01/07/2026.',0,[['bh','Điều 53',53],['ds','Điều 29',29]]],
+['ts','Điều kiện và mức hưởng thai sản','Đóng BHXH bắt buộc từ đủ 6 tháng trong 12 tháng liền kề trước khi sinh. Mức hưởng một tháng bằng 100% bình quân lương đóng BHXH của 6 tháng gần nhất. Trợ cấp một lần bằng 2 lần mức tham chiếu cho mỗi con.',0,[['bh','Điều 50',50],['bh','Điều 58',58],['bh','Điều 59',59]]],
+['ts','Khám thai, sảy thai','Khám thai tối đa 5 lần, mỗi lần không quá 2 ngày. Khi sảy thai hoặc phá thai, được nghỉ tối đa 10, 20, 40 hoặc 50 ngày tùy tuổi thai.',0,[['bh','Điều 51',51],['bh','Điều 52',52]]],
 
 ['bh','Người phải tham gia BHXH bắt buộc','Người có hợp đồng từ đủ 1 tháng, kể cả thỏa thuận mang tên khác nhưng có trả công và có quản lý, điều hành. Người làm không trọn thời gian cũng tham gia nếu lương tháng bằng hoặc cao hơn mức thấp nhất dùng để đóng.',0,[['bh','Điều 2',2]]],
 ['bh','Đăng ký tham gia BHXH','Nộp hồ sơ trong 30 ngày kể từ ngày người lao động thuộc diện tham gia.',0,[['bh','Điều 28',28]]],
@@ -275,31 +292,37 @@ const cites=cs=>{const m=[];cs.forEach(c=>{const x=m.find(y=>y.k===c[0]);x?x.a.p
 return '<div class="c">'+m.map(x=>`<div><b>${x.a.map(c=>c[1]).join(', ').replace(/, Điều /g,', ')}, ${DOCS[x.k][0]}</b>${links(x.k,x.a[0][2])}</div>`).join('')+'</div>'};
 const stat=f=>f>iso?`<span class="st s">Áp dụng từ ${dm(f)}</span>`:'<span class="st">Đang áp dụng</span>';
 P.forEach(p=>{p.f=p[5]||p[4].map(c=>DOCS[c[0]][2]).sort()[0];p.s=nf([p[1],p[2],TOP[p[0]],...p[4].map(c=>c[1]+' '+DOCS[c[0]][0])].join(' '))});
-$('top').innerHTML='<option value="">Tất cả</option>'+Object.entries(TOP).map(([k,v])=>`<option value="${k}">${v}</option>`).join('');
-$('dt').innerHTML='<option value="">Tất cả</option>'+Object.entries(DTOP).map(([k,v])=>`<option value="${k}">${v}</option>`).join('');
+let area='';
+const tops=()=>{const o=$('top').value,l=area?AR[area][2]:Object.keys(AR).flatMap(k=>AR[k][2]);$('top').innerHTML='<option value="">Tất cả</option>'+l.map(k=>`<option value="${k}">${TOP[k]}</option>`).join('');$('top').value=l.includes(o)?o:''};
+$('ar').innerHTML=[['','Tất cả'],...Object.entries(AR).map(([k,a])=>[k,a[0]])].map(([k,n])=>`<button type="button" data-a="${k}">${n}</button>`).join('');
+const DS={};Object.keys(DOCS).forEach(k=>DS[k]=new Set([da(k)]));P.forEach(p=>p[4].forEach(c=>DS[c[0]].add(TA[p[0]])));
+P.forEach(p=>p.s+=' '+nf(AR[TA[p[0]]][0].replace('&amp;','&')));
 /* số phải khớp trọn, để "điều 14" không ra "điều 145" */
 const hit=(s,q)=>nf(q).trim().split(/\s+/).every(w=>/^\d+$/.test(w)?new RegExp('(^|\\D)'+w+'(\\D|$)').test(s):s.includes(w))&&(!/dieu \d+/.test(nf(q))||new RegExp(nf(q).match(/dieu \d+/)[0]+'(\\D|$)').test(s));
 const draw=()=>{const q=$('q').value,t=$('top').value,a=$('ap').value,s=$('st').value;
-const r=P.filter(p=>(!q.trim()||hit(p.s,q))&&(!t||p[0]===t)&&(a!=='vp'||p[3]!==1)&&(s===''||(p.f<=iso)===(s==='1')));
-$('n').textContent=r.length+' nội dung';$('clr').hidden=!(q||t||a||s);
-$('list').innerHTML=r.length?Object.keys(TOP).map(k=>{const x=r.filter(p=>p[0]===k);return x.length?`<div class="g"><h2>${TOP[k]}</h2>${x.map(p=>`<article class="r"><div><h3>${p[1]}</h3><p>${p[2]}</p><div class="m">${stat(p.f)}<span>${A[p[3]]}</span>${p[6]?'<span>Cần đối chiếu văn bản gốc</span>':''}</div></div>${cites(p[4])}</article>`).join('')}</div>`:''}).join(''):'<p class="none">Không tìm thấy nội dung phù hợp. Thử từ khóa ngắn hơn hoặc xóa bộ lọc.</p>'};
-const drawD=()=>{const q=$('dq').value,t=$('dt').value,s=$('ds').value;
-const r=Object.entries(DOCS).filter(([k,d])=>(!q.trim()||nf(d.slice(0,2).join(' ')).includes(nf(q).trim()))&&(!t||d[3]===t)&&(s===''||(d[2]<=iso)===(s==='1')));
+const r=P.filter(p=>(!area||TA[p[0]]===area)&&(!q.trim()||hit(p.s,q))&&(!t||p[0]===t)&&(a!=='vp'||p[3]!==1)&&(s===''||(p.f<=iso)===(s==='1')));
+$('n').textContent=r.length+' nội dung';$('clr').hidden=!(q||t||a||s||area);
+$('list').innerHTML=r.length?Object.entries(AR).map(([g,ar])=>{const y=r.filter(p=>TA[p[0]]===g);return y.length?`<div class="g"><h2>${ar[0]}</h2><p class="sub">${ar[1]}</p>${ar[2].map(k=>{const x=y.filter(p=>p[0]===k);return x.length?(ar[2].length>1?`<h3 class="k">${TOP[k]}</h3>`:'')+x.map(p=>`<article class="r"><div><h4>${p[1]}</h4><p>${p[2]}</p><div class="m">${stat(p.f)}<span>${A[p[3]]}</span>${p[6]?'<span>Cần đối chiếu văn bản gốc</span>':''}</div></div>${cites(p[4])}</article>`).join(''):''}).join('')}</div>`:''}).join(''):'<p class="none">Không tìm thấy nội dung phù hợp. Thử từ khóa ngắn hơn hoặc xóa bộ lọc.</p>'};
+const drawD=()=>{const q=$('dq').value,s=$('ds').value;
+const r=Object.entries(DOCS).filter(([k,d])=>(!q.trim()||nf(d.slice(0,2).join(' ')).includes(nf(q).trim()))&&(!area||DS[k].has(area))&&(s===''||(d[2]<=iso)===(s==='1')));
 $('dn').textContent=r.length+' văn bản';
-$('docs').innerHTML=r.length?Object.keys(DTOP).map(g=>{const x=r.filter(e=>e[1][3]===g);return x.length?`<div class="g"><h2>${DTOP[g]}</h2>${x.map(([k,d])=>`<article class="r"><div><h3>${d[0]}</h3><p>${d[1]}</p><div class="m">${d[2]>iso?`<span class="st s">Có hiệu lực từ ${dm(d[2])}</span>`:`<span class="st">Đang hiệu lực</span><span>Từ ${dm(d[2])}</span>`}<span>${A[d[4]]}</span>${d[7]?`<span>${d[7]}</span>`:''}</div></div><div class="c">${links(k,0)}</div></article>`).join('')}</div>`:''}).join(''):'<p class="none">Không tìm thấy văn bản phù hợp. Thử nhập riêng số hiệu.</p>'};
-$('ch').innerHTML=CH.map(([d,x])=>`<div class="t"><strong>${dm(d)}</strong><div>${x.map(i=>`<div class="r"><div><p>${i[0]}</p><div class="m">${d<=iso?'<span class="st">Đã áp dụng</span>':''}<span>${A[i[2]]}</span></div></div><div class="c"><b>${DOCS[i[1]][0]}</b>${links(i[1],0)}</div></div>`).join('')}</div></div>`).join('');
+$('docs').innerHTML=r.length?(area?[area]:Object.keys(AR)).map(g=>{const x=area?r:r.filter(e=>da(e[0])===g);return x.length?`<div class="g"><h2>${AR[g][0]}</h2>${x.map(([k,d])=>`<article class="r"><div><h3>${d[0]}</h3><p>${d[1]}</p><div class="m">${d[2]>iso?`<span class="st s">Có hiệu lực từ ${dm(d[2])}</span>`:`<span class="st">Đang hiệu lực</span><span>Từ ${dm(d[2])}</span>`}<span>${A[d[4]]}</span>${d[7]?`<span>${d[7]}</span>`:''}</div></div><div class="c">${links(k,0)}</div></article>`).join('')}</div>`:''}).join(''):'<p class="none">Không tìm thấy văn bản phù hợp. Thử nhập riêng số hiệu.</p>'};
+const drawC=()=>{const cs=CH.map(([d,x])=>[d,x.filter(i=>!area||ia(i[1])===area)]).filter(c=>c[1].length);$('cn').textContent=cs.reduce((n,c)=>n+c[1].length,0)+' thay đổi';
+$('ch').innerHTML=cs.map(([d,x])=>`<div class="t"><strong>${dm(d)}</strong><div>${x.map(i=>`<div class="r"><div><p>${i[0]}</p><div class="m">${d<=iso?'<span class="st">Đã áp dụng</span>':''}<span>${AR[ia(i[1])][0]}</span><span>${A[i[2]]}</span></div></div><div class="c"><b>${DOCS[i[1]][0]}</b>${links(i[1],0)}</div></div>`).join('')}</div></div>`).join('')||'<p class="none">Mảng này chưa có thay đổi nào trong danh sách.</p>'};
 const y=now.getFullYear(),today=new Date(y,now.getMonth(),now.getDate());
 const cal=CAL.map(c=>{let d=new Date(y,c[0]-1,c[1]);if(d<=today)d=new Date(y+1,c[0]-1,c[1]);return{c,d}}).sort((a,b)=>a.d-b.d);
 const fd=d=>String(d.getDate()).padStart(2,'0')+'/'+String(d.getMonth()+1).padStart(2,'0')+'/'+d.getFullYear();
-$('cal').innerHTML=cal.map(({c,d})=>{const n=Math.round((d-today)/864e5);return `<div class="t"><strong>${fd(d)}</strong><div class="r"><div><h3>${c[2]}</h3><p>${c[3]}.</p><div class="m">${n<=30?`<span class="st s">Còn ${n} ngày</span>`:''}<span>${A[c[4]]}</span>${c[6]?'<span>Cần đối chiếu văn bản gốc</span>':''}</div></div>${cites([c[5]])}</div></div>`}).join('');
+const drawL=()=>{$('cal').innerHTML=cal.filter(({c})=>!area||ia(c[5][0])===area).map(({c,d})=>{const n=Math.round((d-today)/864e5);return `<div class="t"><strong>${fd(d)}</strong><div class="r"><div><h3>${c[2]}</h3><p>${c[3]}.</p><div class="m">${n<=30?`<span class="st s">Còn ${n} ngày</span>`:''}<span>${AR[ia(c[5][0])][0]}</span><span>${A[c[4]]}</span>${c[6]?'<span>Cần đối chiếu văn bản gốc</span>':''}</div></div>${cites([c[5]])}</div></div>`}).join('')||'<p class="none">Mảng này chưa có báo cáo định kỳ nào trong lịch.</p>'};
 const nx=CH.find(c=>c[0]>iso);
 const nr=[[cal[0].d,`<b>Trước ${fd(cal[0].d)}</b><span>${cal[0].c[2]}. <a href="#lich">Xem lịch báo cáo</a></span>`]];if(nx)nr.push([new Date(nx[0]+'T00:00'),`<b>Từ ${dm(nx[0])}</b><span>${nx[1][0][0]}. <a href="#thay-doi">Xem các thay đổi</a></span>`]);
 $('next').innerHTML=nr.sort((a,b)=>a[0]-b[0]).map(x=>x[1]).join('');
-['q','top','ap','st'].forEach(i=>$(i).addEventListener('input',draw));['dq','dt','ds'].forEach(i=>$(i).addEventListener('input',drawD));
-$('clr').addEventListener('click',()=>{['q','top','ap','st'].forEach(i=>$(i).value='');draw();$('q').focus()});
+['q','top','ap','st'].forEach(i=>$(i).addEventListener('input',draw));const setA=k=>{area=AR[k]?k:'';document.querySelectorAll('#ar button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.a===area));tops();draw();drawD();drawC();drawL()};
+$('ar').addEventListener('click',e=>{const b=e.target.closest('button');if(b)setA(b.dataset.a)});
+['dq','ds'].forEach(i=>$(i).addEventListener('input',drawD));
+$('clr').addEventListener('click',()=>{['q','top','ap','st'].forEach(i=>$(i).value='');setA('');$('q').focus()});
 const V=['dieu-luat','thay-doi','lich','van-ban'];
 const go=e=>{const h=location.hash.slice(1),v=V.includes(h)?h:V[0];V.forEach(x=>$('v-'+x).hidden=x!==v);document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));if(e){const n=document.querySelector('nav');if(scrollY>n.offsetTop)scrollTo(0,document.querySelector('header').offsetHeight)}};
 addEventListener('hashchange',go);
-const F=['q','top','ap','st','dq','dt','ds'],start=s=>{if(s)F.forEach(i=>{if(s[i]!=null)$(i).value=s[i]});draw();drawD();go()};
+const F=['q','top','ap','st','dq','ds'],start=s=>{setA(s&&s.area||'');if(s){F.forEach(i=>{if(s[i]!=null)$(i).value=s[i]});draw();drawD()}go()};
 start();
 }</script></body></html>
