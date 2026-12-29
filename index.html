@@ -43,6 +43,7 @@ button{font:inherit;color:var(--link);background:none;border:0;padding:0 4px;min
 .note{background:var(--panel);padding:16px 20px;margin-top:20px;max-width:none}
 footer{border-top:1px solid var(--line);padding:28px 0 96px;color:var(--mut);font-size:15px}footer h2{font-size:20px;color:var(--ink);margin-bottom:8px}footer p{max-width:75ch}footer p+p{margin-top:8px}
 .none{padding:32px 0}
+.dl{display:inline-flex;align-items:center;min-height:44px;margin-top:12px;padding:0 16px;border:1px solid var(--on);border-radius:4px;font-weight:600;text-decoration:none}.dl:hover{background:var(--panel)}.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 #ask{position:fixed;right:20px;bottom:20px;z-index:8;min-height:48px;padding:0 18px;background:var(--on);color:var(--onink);text-decoration:none;font-weight:600;border-radius:4px;box-shadow:0 2px 10px #0004}
 #chat{position:fixed;inset:auto 20px 20px auto;z-index:9;margin:0;width:min(400px,calc(100vw - 24px));max-height:calc(100dvh - 40px);overflow:auto;padding:20px;background:var(--bg);color:var(--ink);border:1px solid var(--mut);border-radius:6px;box-shadow:0 8px 32px #0005}
 #chat .top{display:flex;justify-content:space-between;align-items:center;gap:12px}#chat h2{font-size:21px}
@@ -58,7 +59,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 96px;color:var(--mut);fon
 <header><div class="w"><div class="tab"></div><h1>Luật hành chính nhân sự đang áp dụng</h1>
 <p class="sub">Dành cho phòng khám nha khoa và doanh nghiệp văn phòng. Kiểm tra văn bản mới gần nhất: <span id="chk"></span>. Bấm liên kết bên cạnh mỗi nội dung để mở văn bản gốc.</p>
 <div class="next" id="next"></div></div></header>
-<nav aria-label="Các phần của trang"><div class="w"><a href="#dieu-luat">Điều luật</a><a href="#quyen-trach-nhiem">Quyền và trách nhiệm</a><a href="#thay-doi">Sắp thay đổi</a><a href="#du-thao">Dự thảo</a><a href="#lich">Lịch báo cáo</a><a href="#van-ban">Văn bản</a></div></nav>
+<nav aria-label="Các phần của trang"><div class="w"><a href="#dieu-luat">Điều luật</a><a href="#quyen-trach-nhiem">Quyền và trách nhiệm</a><a href="#thay-doi">Sắp thay đổi</a><a href="#du-thao">Dự thảo</a><a href="#lich">Lịch báo cáo</a><a href="#van-ban">Văn bản</a><a href="#bieu-mau">Biểu mẫu</a></div></nav>
 <main><div class="w">
 <div class="ar" id="ar" role="group" aria-label="Chọn mảng công việc"></div>
 <section class="view" id="v-dieu-luat"><h2>Điều luật theo mảng công việc</h2>
@@ -75,6 +76,8 @@ footer{border-top:1px solid var(--line);padding:28px 0 96px;color:var(--mut);fon
 <section class="view" id="v-van-ban" hidden><h2>Danh mục văn bản</h2>
 <div class="f d"><label for="dq">Tìm số hiệu hoặc tên<input id="dq" type="search" placeholder="Ví dụ: 145/2020" autocomplete="off"></label><label for="ds">Hiệu lực<select id="ds"><option value="">Tất cả</option><option value="1">Đang hiệu lực</option><option value="0">Sắp có hiệu lực</option></select></label></div>
 <div class="cnt"><span id="dn" role="status"></span></div><div id="docs"></div></section>
+<section class="view" id="v-bieu-mau" hidden><h2>Biểu mẫu</h2><p class="sub">Mỗi mẫu là tệp Word để trống phần thông tin riêng. Tải về rồi điền vào các chỗ gạch dưới và ngoặc vuông.</p>
+<p class="note"><strong>Kiểm tra trước khi ký.</strong> Các mẫu chưa được đối chiếu đầy đủ với luật hiện hành. Hãy so lại với văn bản bên cạnh mỗi mẫu trước khi dùng.</p><div id="bm"></div></section>
 </div></main>
 <footer><div class="w"><h2>Lưu ý khi sử dụng</h2>
 <p>Nội dung trên trang là phần tóm tắt để tra cứu nhanh. Trang không phải nguồn chính thức và không thay cho tư vấn pháp lý. Hãy mở văn bản gốc trước khi ban hành quy định nội bộ, tính tiền hoặc xử lý kỷ luật.</p>
@@ -131,7 +134,8 @@ $('rl').innerHTML=[['l','Người lao động'],['s','Người sử dụng lao �
 $('chk').textContent=dm(CHK);
 const drawT=()=>{$('dr').innerHTML=DR.filter(x=>!area||x[0]===area).map(x=>`<article class="r"><div><h4>${x[1]}</h4><p>${x[2]}</p><div class="m"><span class="st s">Dự thảo</span><span>${x[3]}</span><span>${AR[x[0]][0]}</span></div></div><div class="c"><b>${x[4]}</b><span>${x[5].map(l=>`<a href="${l[1]}" target="_blank" rel="noopener">${l[0]}</a>`).join('')}</span></div></article>`).join('')||'<p class="none">Mảng này chưa có dự thảo nào đang theo dõi.</p>'};
 $('log').innerHTML=LOG.slice(0,30).map(x=>`<div class="t"><strong>${dm(x[0])}</strong><p>${x[1]}</p></div>`).join('');
-const setA=k=>{area=AR[k]?k:'';document.querySelectorAll('#ar button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.a===area));tops();draw();drawD();drawC();drawL();drawR();drawT()};
+const drawB=()=>{$('bm').innerHTML=BM.filter(x=>!area||x[0]===area).map(x=>`<article class="r"><div><h3>${x[1]}</h3><p>${x[2]}</p><div class="m"><span>${AR[x[0]][0]}</span><span>${A[x[3]]}</span></div><a class="dl" href="bieu-mau/${x[4]}" download>Tải tệp Word<span class="vh">: ${x[1]}</span></a></div><div class="c">${x[5].map(c=>`<div><b>${c[1]?c[1]+', ':''}${DOCS[c[0]][0]}</b>${links(c[0],c[2]||0)}</div>`).join('')}</div></article>`).join('')||'<p class="none">Mảng này chưa có biểu mẫu. Bấm “Tất cả” để xem đủ.</p>'};
+const setA=k=>{area=AR[k]?k:'';document.querySelectorAll('#ar button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.a===area));tops();draw();drawD();drawC();drawL();drawR();drawT();drawB()};
 $('ar').addEventListener('click',e=>{const b=e.target.closest('button');if(b)setA(b.dataset.a)});
 ['dq','ds'].forEach(i=>$(i).addEventListener('input',drawD));
 $('clr').addEventListener('click',()=>{['q','top','ap','st'].forEach(i=>$(i).value='');setA('');$('q').focus()});
@@ -160,7 +164,7 @@ $('chat-c').addEventListener('click',async()=>{const q=$('chat-i').value.trim();
 const box=$('chat'),ask=$('ask'),shut=f=>{box.close();ask.hidden=false;ask.setAttribute('aria-expanded','false');if(f)ask.focus()};
 ask.addEventListener('click',()=>{box.show();ask.hidden=true;ask.setAttribute('aria-expanded','true');$('chat-i').focus()});
 $('chat-x').addEventListener('click',()=>shut(true));box.addEventListener('keydown',e=>{if(e.key==='Escape')shut(true)});
-const V=['dieu-luat','quyen-trach-nhiem','thay-doi','du-thao','lich','van-ban'];
+const V=['dieu-luat','quyen-trach-nhiem','thay-doi','du-thao','lich','van-ban','bieu-mau'];
 const go=e=>{const h=location.hash.slice(1),v=V.includes(h)?h:V[0];V.forEach(x=>$('v-'+x).hidden=x!==v);document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+v?(a.setAttribute('aria-current','page'),a.parentNode.scrollLeft=a.offsetLeft-a.parentNode.offsetLeft-60):a.removeAttribute('aria-current'));if(e){const n=document.querySelector('nav');if(scrollY>n.offsetTop)scrollTo(0,document.querySelector('header').offsetHeight)}};
 addEventListener('hashchange',go);
 const F=['q','top','ap','st','dq','ds','rs','rk'],start=s=>{setA(s&&s.area||'');if(s){F.forEach(i=>{if(s[i]!=null)$(i).value=s[i]});draw();drawD();drawR()}go()};

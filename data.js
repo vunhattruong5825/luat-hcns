@@ -271,7 +271,17 @@ const DR=[
 ];
 /* Nhật ký, mới nhất ở trên: [ngày, nội dung]. Chỉ ghi ngày có thay đổi. */
 const LOG=[
+['2026-12-29','Thêm mục Biểu mẫu với 6 mẫu hợp đồng, thỏa thuận và cam kết để tải về.'],
 ['2026-12-29','Theo dõi thêm 2 dự thảo: sửa Thông tư 10/2020 về hợp đồng lao động, và sửa các văn bản hướng dẫn về lưu trữ. Cập nhật tiến độ sửa Nghị định 145/2020 theo Quyết định 2559/QĐ-TTg.'],
 ['2026-12-28','Bổ sung Nghị định 451/2026 về giải quyết khiếu nại lao động, có hiệu lực từ 22/12/2026, và 2 nội dung liên quan.'],
 ['2026-12-28','Lập trang với 59 văn bản, 100 điều luật theo mảng công việc, phần quyền và trách nhiệm, và 3 dự thảo đang theo dõi.']
+];
+/* Biểu mẫu tải về: [mảng, tên, mô tả, áp dụng như DOCS, tệp trong bieu-mau/, [[văn bản liên quan, 'Điều N', N]]]. Chỉ đăng bản trống, không có thông tin cá nhân, tên công ty, mức lương. */
+const BM=[
+['qh','Hợp đồng thử việc','Dùng khi nhận người vào thử việc. Có thời hạn, công việc, lương thử việc và các khoản hỗ trợ.',0,'hop-dong-thu-viec.docx',[['bl','Điều 24',24]]],
+['hc','Hợp đồng lao động lần 1, khối văn phòng','Hợp đồng xác định thời hạn 1 năm. Có lương, phụ cấp, các khoản hỗ trợ và bảo hiểm.',0,'hop-dong-lao-dong-lan-1.docx',[['bl','Điều 21',21],['t10','Điều 3',3]]],
+['hc','Hợp đồng lao động lần 1, bác sĩ','Hợp đồng xác định thời hạn 1 năm cho bác sĩ. Có thêm bàn giao ca điều trị và hoa hồng theo doanh thu.',1,'hop-dong-lao-dong-bac-si-lan-1.docx',[['bl','Điều 21',21],['t10','Điều 3',3]]],
+['pk','Thỏa thuận bác sĩ','Ký kèm hợp đồng của bác sĩ. Nêu trách nhiệm chuyên môn, phối hợp điều trị và bàn giao khi nghỉ việc.',1,'thoa-thuan-bac-si.docx',[['kb']]],
+['pk','Hợp đồng dịch vụ với bác sĩ bán thời gian','Dùng khi thuê bác sĩ theo dịch vụ chuyên môn, tính phí theo tỷ lệ doanh thu.',1,'hop-dong-dich-vu-bac-si.docx',[['kb']]],
+['hc','Bản cam kết bảo mật thông tin','Ký kèm hợp đồng. Nêu việc sử dụng dữ liệu cá nhân của nhân viên và giữ bí mật thông tin công ty.',0,'cam-ket-bao-mat-thong-tin.docx',[['dl'],['bl','Điều 21',21]]]
 ];
