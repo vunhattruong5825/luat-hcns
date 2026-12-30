@@ -57,6 +57,7 @@ t32:['Thông tư 32/2023/TT-BYT','Hành nghề, cập nhật kiến thức y kho
 t25y:['Thông tư 25/2026/TT-BYT','Sửa Thông tư 32/2023','2026-08-15','kb',1,'',g(218704)],
 t16:['Thông tư 16/2018/TT-BYT','Kiểm soát nhiễm khuẩn','2018-10-01','kb',1,T+Y+'Thong-tu-16-2018-TT-BYT-quy-dinh-ve-kiem-soat-nhiem-khuan-trong-co-so-kham-benh-chua-benh-389675.aspx',v(132194)],
 t20:['Thông tư 20/2021/TT-BYT','Phân loại, thu gom, lưu giữ chất thải y tế','2022-01-10','kb',1,T+M+'Thong-tu-20-2021-TT-BYT-quan-ly-chat-thai-y-te-trong-pham-vi-khuon-vien-co-so-y-te-496061.aspx',v(166211)],
+t46:['Thông tư 46/2026/TT-BYT','Tiêu chuẩn chất lượng cơ bản của cơ sở khám, chữa bệnh không phải bệnh viện','2027-01-01','kb',1,T+Y+'Thong-tu-46-2026-TT-BYT-tieu-chuan-chat-luong-co-ban-doi-voi-co-so-kham-benh-chua-benh-734223.aspx',g(220297)],
 pb:['Luật Phòng bệnh 114/2025/QH15','Phòng, chống dịch bệnh','2026-07-01','kb',1,T+Y+'Luat-Phong-benh-2025-so-114-2025-QH15-658530.aspx',g(216498)],
 n90:['Nghị định 90/2026/NĐ-CP','Xử phạt vi phạm trong lĩnh vực y tế','2026-05-15','kb',1,T+'Vi-pham-hanh-chinh/Nghi-dinh-90-2026-ND-CP-xu-phat-vi-pham-hanh-chinh-trong-linh-vuc-y-te-639959.aspx',g(217386),'Thay Nghị định 117/2020'],
 dl:['Luật Bảo vệ dữ liệu cá nhân 91/2025/QH15','Dữ liệu nhân viên, ứng viên và bệnh nhân','2026-01-01','dl',0,T+'Bo-may-hanh-chinh/Luat-Bao-ve-du-lieu-ca-nhan-2025-so-91-2025-QH15-625628.aspx',g(214590)],
@@ -178,6 +179,7 @@ const P=[
 
 ['kb','Giấy phép hành nghề','Người khám, chữa bệnh phải có giấy phép hành nghề còn hiệu lực. Nộp hồ sơ gia hạn trước khi hết hạn ít nhất 60 ngày, kèm minh chứng cập nhật kiến thức y khoa.',1,[['kb','Toàn văn',0],['n96','Điều 18',18],['t32','Toàn văn',0]]],
 ['kb','Đăng ký hành nghề','Đăng ký người hành nghề trước khi người đó làm việc. Khi người hành nghề nghỉ việc, phòng khám báo cơ quan quản lý trong 3 ngày.',1,[['n96','Điều 27 đến 29',27]],0,1],
+['kb','Tiêu chuẩn chất lượng cơ bản và tự đánh giá hằng năm','Phòng khám tự đánh giá chất lượng mỗi năm và công khai kết quả tại phòng khám. Từ 01/01/2027 dùng bộ tiêu chuẩn mới gồm cơ sở vật chất, nhân sự, thiết bị y tế và chuyên môn. Chỉ đạt khi mọi tiêu chuẩn áp dụng đều có.',1,[['t46','Điều 2 và Phụ lục',2],['kb','Điều 58',58]],'2027-01-01'],
 ['kb','Kiểm soát nhiễm khuẩn','Thực hiện khử khuẩn, tiệt khuẩn dụng cụ, vệ sinh tay và phòng ngừa phơi nhiễm cho nhân viên y tế.',1,[['t16','Toàn văn',0]]],
 ['kb','Chất thải y tế','Phân loại tại nơi phát sinh, thu gom, lưu giữ và bàn giao theo từng loại chất thải.',1,[['t20','Toàn văn',0]]],
 ['kb','Phòng, chống dịch bệnh','Phòng khám thực hiện trách nhiệm về phòng bệnh truyền nhiễm theo luật mới, áp dụng từ 01/07/2026.',1,[['pb','Toàn văn',0]]],
@@ -198,6 +200,7 @@ const P=[
 ];
 /* [bên (l: người lao động, s: người sử dụng lao động), loại (q: quyền, t: trách nhiệm), mảng, tiêu đề, nội dung, trích dẫn, hiệu lực riêng] */
 const R=[
+['s','t','pk','Tự đánh giá chất lượng phòng khám','Mỗi năm phòng khám tự đánh giá theo tiêu chuẩn chất lượng cơ bản và công khai kết quả tại phòng khám. Bộ tiêu chuẩn mới áp dụng từ 01/01/2027.',[['kb','Điều 58',58],['t46','Điều 2 và Phụ lục',2]],'2027-01-01'],
 ['l','q','qh','Tự do chọn việc và được đối xử bình đẳng','Được tự do chọn việc làm, nơi làm việc và học nghề. Không bị phân biệt đối xử, cưỡng bức lao động hoặc quấy rối tình dục tại nơi làm việc. Không phải trả chi phí tuyển dụng.',[['bl','Điều 5',5],['bl','Điều 11',11]]],
 ['l','q','cb','Được trả lương đầy đủ, đúng hạn','Lương theo thỏa thuận, phù hợp trình độ và kỹ năng, không thấp hơn lương tối thiểu. Được tự quyết việc chi tiêu lương và được nhận bảng kê mỗi lần trả lương.',[['bl','Điều 5',5],['bl','Điều 90',90],['bl','Điều 94',94],['bl','Điều 95',95]]],
 ['l','q','cb','Được nghỉ và hưởng phúc lợi','Được nghỉ theo chế độ, nghỉ phép năm hưởng lương, nghỉ lễ tết, nghỉ việc riêng và hưởng phúc lợi tập thể. Khi nghỉ phép năm, được tạm ứng ít nhất bằng tiền lương của những ngày nghỉ.',[['bl','Điều 5',5],['bl','Điều 101',101],['bl','Điều 113',113]]],
@@ -239,7 +242,7 @@ const R=[
 ['s','t','se','Không cản trở việc huấn luyện an toàn','Từ 01/03/2027, luật quy định rõ công ty phải tổ chức huấn luyện và không được cản trở người lao động tham gia huấn luyện an toàn.',[['l57','Sửa Điều 7',0]],'2027-03-01']
 ];
 const CH=[
-['2027-01-01',[['Lương tối thiểu Vùng I tăng lên 5.700.000 đồng/tháng và 27.400 đồng/giờ','n399',0],['Áp dụng danh mục mới về công việc có yêu cầu nghiêm ngặt về an toàn, có công việc khám, chữa bệnh','t27',1]]],
+['2027-01-01',[['Lương tối thiểu Vùng I tăng lên 5.700.000 đồng/tháng và 27.400 đồng/giờ','n399',0],['Áp dụng danh mục mới về công việc có yêu cầu nghiêm ngặt về an toàn, có công việc khám, chữa bệnh','t27',1],['Áp dụng tiêu chuẩn chất lượng cơ bản cho phòng khám và cơ sở không phải bệnh viện','t46',1]]],
 ['2027-01-15',[['Áp dụng quy định mới về hồ sơ sức khỏe, người sơ cứu và túi sơ cứu','t58',0]]],
 ['2027-02-01',[['Quỹ tai nạn lao động giảm còn 0,3%, tổng tỷ lệ công ty đóng còn 21,3%','n424',0],['Giờ làm và phép năm riêng cho nhân viên bức xạ. Cơ sở đã có giấy phép được chuyển tiếp 6 tháng','t74',1],['Đào tạo lại an toàn bức xạ 3 năm một lần','t75',1]]],
 ['2027-03-01',[['Thêm hai ngày nghỉ hưởng lương là 27/7 và 24/11, tổng cộng 13 ngày một năm','l52',0],['Nộp hồ sơ BHXH trễ phải giải trình, gây thiệt hại phải bồi thường','l53',0],['Đổi quy định khai báo tai nạn lao động chết người và trách nhiệm huấn luyện an toàn','l57',0],['Đổi quy định về giấy phép khám bệnh, chữa bệnh','l54',1],['UBND cấp tỉnh cấp giấy phép X-quang y tế','n450',1]]]
@@ -259,7 +262,7 @@ const CAL=[
 [12,31,'Hoàn tất đăng ký người phụ thuộc của năm tính thuế','Gồm cả hồ sơ chứng minh',0,['n253','Điều 48',48]]
 ];
 /* Ngày kiểm tra văn bản mới gần nhất. Chỉ đổi khi đã đọc được danh sách trên cổng Chính phủ. */
-const CHK='2026-12-29';
+const CHK='2026-12-30';
 /* Dự thảo: chưa phải luật, không đưa vào P, R, DOCS hay CH.
    [mảng, tên, nội dung đề xuất, tình trạng, cơ quan soạn, [[nhãn liên kết, địa chỉ]]] */
 const DR=[
@@ -271,6 +274,7 @@ const DR=[
 ];
 /* Nhật ký, mới nhất ở trên: [ngày, nội dung]. Chỉ ghi ngày có thay đổi. */
 const LOG=[
+['2026-12-30','Bổ sung Thông tư 46/2026/TT-BYT về tiêu chuẩn chất lượng cơ bản của phòng khám, có hiệu lực từ 01/01/2027.'],
 ['2026-12-29','Thêm mục Biểu mẫu với 6 mẫu hợp đồng, thỏa thuận và cam kết để tải về.'],
 ['2026-12-29','Theo dõi thêm 2 dự thảo: sửa Thông tư 10/2020 về hợp đồng lao động, và sửa các văn bản hướng dẫn về lưu trữ. Cập nhật tiến độ sửa Nghị định 145/2020 theo Quyết định 2559/QĐ-TTg.'],
 ['2026-12-28','Bổ sung Nghị định 451/2026 về giải quyết khiếu nại lao động, có hiệu lực từ 22/12/2026, và 2 nội dung liên quan.'],
