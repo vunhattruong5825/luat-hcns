@@ -1,9 +1,10 @@
 # Luật hành chính nhân sự Việt Nam: Hành chính
-Kiểm tra văn bản mới gần nhất: 30/12/2026. Trang tóm tắt để tra cứu, không phải nguồn chính thức. So ngày áp dụng với ngày hôm nay để biết quy định đã có hiệu lực chưa.
+Kiểm tra văn bản mới gần nhất: 31/12/2026. Trang tóm tắt để tra cứu, không phải nguồn chính thức. So ngày áp dụng với ngày hôm nay để biết quy định đã có hiệu lực chưa.
 
 ## Điều luật
 - [Hợp đồng và hồ sơ lao động] Hình thức hợp đồng lao động: Ký bằng văn bản, mỗi bên giữ một bản. Hợp đồng điện tử có giá trị như văn bản. Chỉ được giao kết bằng lời nói khi thời hạn dưới 1 tháng, trừ một số trường hợp luật quy định. Áp dụng từ 01/01/2021, mọi doanh nghiệp. Căn cứ: Điều 14 Bộ luật Lao động 45/2019/QH14.
 - [Hợp đồng và hồ sơ lao động] Nội dung bắt buộc của hợp đồng: Ghi rõ thông tin hai bên, công việc và địa điểm, thời hạn, mức lương, phụ cấp và khoản bổ sung, nâng lương, giờ làm và nghỉ, bảo hộ, bảo hiểm, đào tạo. Áp dụng từ 01/01/2021, mọi doanh nghiệp. Căn cứ: Điều 21 Bộ luật Lao động 45/2019/QH14; Điều 3 Thông tư 10/2020/TT-BLĐTBXH.
+- [Hợp đồng và hồ sơ lao động] Thông tin hai bên trong hợp đồng: Từ 01/03/2027, hợp đồng ghi họ tên, ngày sinh, giới tính, nơi cư trú, số định danh cá nhân hoặc hộ chiếu của người lao động. Tên và địa chỉ công ty ghi theo giấy đăng ký doanh nghiệp. Hợp đồng đã ký trước đó được dùng đến hết hạn, nhưng khi sửa đổi, bổ sung thì phải cập nhật các thông tin này. Áp dụng từ 01/03/2027, mọi doanh nghiệp. Căn cứ: Điều 1 Thông tư 37/2026/TT-BNV; Điều 2 Thông tư 37/2026/TT-BNV.
 - [Hợp đồng và hồ sơ lao động] Sổ quản lý lao động: Lập sổ bằng giấy hoặc điện tử trong 30 ngày kể từ ngày bắt đầu hoạt động, và xuất trình khi cơ quan có thẩm quyền yêu cầu. Áp dụng từ 01/01/2021, mọi doanh nghiệp. Căn cứ: Điều 12 Bộ luật Lao động 45/2019/QH14; Điều 3 Nghị định 145/2020/NĐ-CP.
 - [Hợp đồng và hồ sơ lao động] Đăng ký thông tin lao động: Đăng ký và điều chỉnh thông tin lao động được làm cùng hồ sơ BHXH, áp dụng từ 01/07/2026. Áp dụng từ 01/01/2026, mọi doanh nghiệp. Căn cứ: Điều 5 Nghị định 318/2025/NĐ-CP; Điều 7 Nghị định 318/2025/NĐ-CP.
 - [Hợp đồng và hồ sơ lao động] Hợp đồng lao động điện tử: Công ty ký hợp đồng điện tử phải dùng nền tảng đáp ứng điều kiện của nghị định. Từ 01/01/2027 cần đáp ứng đủ Điều 6. Áp dụng từ 01/01/2026, khi có phát sinh. Căn cứ: Điều 6 Nghị định 337/2025/NĐ-CP; Toàn văn Thông tư 08/2026/TT-BNV. Cần đối chiếu văn bản gốc.
@@ -25,18 +26,21 @@ Kiểm tra văn bản mới gần nhất: 30/12/2026. Trang tóm tắt để tra
 - Người sử dụng lao động, trách nhiệm: Những việc không được làm khi ký hợp đồng. Không giữ bản chính giấy tờ tùy thân, văn bằng, chứng chỉ. Không yêu cầu đặt cọc tiền hoặc tài sản để bảo đảm thực hiện hợp đồng. Không buộc làm việc để trả nợ cho công ty. Căn cứ: Điều 17 Bộ luật Lao động 45/2019/QH14.
 - Người sử dụng lao động, trách nhiệm: Bảo vệ dữ liệu của ứng viên và nhân viên. Chỉ thu thập thông tin phục vụ tuyển dụng và có sự đồng ý của ứng viên. Xóa dữ liệu khi không tuyển hoặc khi chấm dứt hợp đồng, trừ khi có thỏa thuận hoặc luật quy định khác. Phải cho nhân viên biết nếu giám sát bằng công nghệ. Căn cứ: Điều 25 Luật Bảo vệ dữ liệu cá nhân 91/2025/QH15.
 
+## Thay đổi theo ngày hiệu lực
+- Từ 01/03/2027: Đổi cách ghi thông tin hai bên trong hợp đồng lao động. Căn cứ: Thông tư 37/2026/TT-BNV.
+
 ## Báo cáo định kỳ hằng năm, nộp trước ngày ghi
 - Trước 05/06: Báo cáo sử dụng lao động 6 tháng đầu năm. Nên hỏi Sở Nội vụ về cách nộp, vì đăng ký lao động đã chuyển sang làm cùng hồ sơ BHXH. Căn cứ: Điều 4 Nghị định 145/2020/NĐ-CP.
 - Trước 05/12: Báo cáo sử dụng lao động cả năm. Nên hỏi Sở Nội vụ về cách nộp. Căn cứ: Điều 4 Nghị định 145/2020/NĐ-CP.
 
 ## Dự thảo, CHƯA PHẢI LUẬT
 - Sửa Nghị định 145/2020 hướng dẫn Bộ luật Lao động: Đề xuất báo cáo sử dụng lao động 6 tháng và hằng năm qua Nền tảng hợp đồng lao động điện tử, gửi Sở Nội vụ. Bản dự thảo tháng 7/2026 chưa thấy đề xuất về làm thêm giờ, kỷ luật hoặc đối thoại. Đã hết hạn góp ý. Theo Quyết định 2559/QĐ-TTg, Bộ Nội vụ trình Chính phủ trước ngày 15/02/2027. Cơ quan soạn: Bộ Nội vụ.
-- Sửa Thông tư 10/2020 về nội dung hợp đồng lao động: Đề xuất viết lại cách ghi tên người sử dụng lao động và thông tin người lao động trong hợp đồng: họ tên, ngày sinh, giới tính, nơi cư trú, số điện thoại, email nếu có, số định danh cá nhân hoặc hộ chiếu. Dự kiến có hiệu lực từ 01/03/2027. Theo kế hoạch ban hành trong tháng 12/2026, chưa thấy văn bản ban hành. Cơ quan soạn: Bộ Nội vụ.
 - Sửa Nghị định 113/2025, Thông tư 05/2025 và Thông tư 06/2025 về lưu trữ: Sửa văn bản hướng dẫn Luật Lưu trữ theo Luật 52/2026. Chưa đọc được nội dung đề xuất cụ thể. Theo kế hoạch, nghị định trình Chính phủ và hai thông tư ban hành trong tháng 12/2026, chưa thấy văn bản ban hành. Cơ quan soạn: Bộ Nội vụ.
 
 ## Văn bản và liên kết gốc
 - Nghị định 318/2025/NĐ-CP: Đăng ký lao động và hệ thống thông tin thị trường lao động. Hiệu lực 01/01/2026. https://thuvienphapluat.vn/van-ban/Lao-dong-Tien-luong/Nghi-dinh-318-2025-ND-CP-huong-dan-Luat-Viec-lam-ve-dang-ky-lao-dong-684385.aspx ; https://vanban.chinhphu.vn/?docid=216184&pageid=27160
-- Thông tư 10/2020/TT-BLĐTBXH: Nội dung của hợp đồng lao động, nghề ảnh hưởng xấu đến sinh sản và nuôi con. Hiệu lực 01/01/2021. Chưa tìm thấy văn bản thay thế. https://thuvienphapluat.vn/van-ban/Lao-dong-Tien-luong/Thong-tu-10-2020-TT-BLDTBXH-huong-dan-Bo-luat-Lao-dong-noi-dung-hop-dong-lao-dong-454406.aspx
+- Thông tư 10/2020/TT-BLĐTBXH: Nội dung của hợp đồng lao động, nghề ảnh hưởng xấu đến sinh sản và nuôi con. Hiệu lực 01/01/2021. Có sửa đổi từ 01/03/2027. https://thuvienphapluat.vn/van-ban/Lao-dong-Tien-luong/Thong-tu-10-2020-TT-BLDTBXH-huong-dan-Bo-luat-Lao-dong-noi-dung-hop-dong-lao-dong-454406.aspx
+- Thông tư 37/2026/TT-BNV: Sửa Thông tư 10/2020 về nội dung hợp đồng lao động. Hiệu lực 01/03/2027. https://vanban.chinhphu.vn/?docid=220948&pageid=27160
 - Nghị định 337/2025/NĐ-CP: Hợp đồng lao động điện tử. Hiệu lực 01/01/2026. https://thuvienphapluat.vn/van-ban/Lao-dong-Tien-luong/Nghi-dinh-337-2025-ND-CP-giao-ket-thuc-hien-hop-dong-lao-dong-dien-tu-679694.aspx ; https://vanban.chinhphu.vn/?docid=216284&pageid=27160
 - Thông tư 08/2026/TT-BNV: Hướng dẫn Nghị định 337/2025 về hợp đồng lao động điện tử. Hiệu lực 01/07/2026. https://thuvienphapluat.vn/van-ban/Lao-dong-Tien-luong/Thong-tu-08-2026-TT-BNV-huong-dan-Nghi-dinh-337-2025-ND-CP-hop-dong-lao-dong-dien-tu-705977.aspx ; https://vanban.chinhphu.vn/?docid=218200&pageid=27160
 - Luật Bảo vệ dữ liệu cá nhân 91/2025/QH15: Dữ liệu nhân viên, ứng viên và bệnh nhân. Hiệu lực 01/01/2026. https://thuvienphapluat.vn/van-ban/Bo-may-hanh-chinh/Luat-Bao-ve-du-lieu-ca-nhan-2025-so-91-2025-QH15-625628.aspx ; https://vanban.chinhphu.vn/?docid=214590&pageid=27160
