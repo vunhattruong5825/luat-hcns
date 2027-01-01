@@ -1,5 +1,5 @@
 # Luật hành chính nhân sự Việt Nam: Hành chính
-Kiểm tra văn bản mới gần nhất: 31/12/2026. Trang tóm tắt để tra cứu, không phải nguồn chính thức. So ngày áp dụng với ngày hôm nay để biết quy định đã có hiệu lực chưa.
+Kiểm tra văn bản mới gần nhất: 01/01/2027. Trang tóm tắt để tra cứu, không phải nguồn chính thức. So ngày áp dụng với ngày hôm nay để biết quy định đã có hiệu lực chưa.
 
 ## Điều luật
 - [Hợp đồng và hồ sơ lao động] Hình thức hợp đồng lao động: Ký bằng văn bản, mỗi bên giữ một bản. Hợp đồng điện tử có giá trị như văn bản. Chỉ được giao kết bằng lời nói khi thời hạn dưới 1 tháng, trừ một số trường hợp luật quy định. Áp dụng từ 01/01/2021, mọi doanh nghiệp. Căn cứ: Điều 14 Bộ luật Lao động 45/2019/QH14.
@@ -35,7 +35,7 @@ Kiểm tra văn bản mới gần nhất: 31/12/2026. Trang tóm tắt để tra
 
 ## Dự thảo, CHƯA PHẢI LUẬT
 - Sửa Nghị định 145/2020 hướng dẫn Bộ luật Lao động: Đề xuất báo cáo sử dụng lao động 6 tháng và hằng năm qua Nền tảng hợp đồng lao động điện tử, gửi Sở Nội vụ. Bản dự thảo tháng 7/2026 chưa thấy đề xuất về làm thêm giờ, kỷ luật hoặc đối thoại. Đã hết hạn góp ý. Theo Quyết định 2559/QĐ-TTg, Bộ Nội vụ trình Chính phủ trước ngày 15/02/2027. Cơ quan soạn: Bộ Nội vụ.
-- Sửa Nghị định 113/2025, Thông tư 05/2025 và Thông tư 06/2025 về lưu trữ: Sửa văn bản hướng dẫn Luật Lưu trữ theo Luật 52/2026. Chưa đọc được nội dung đề xuất cụ thể. Theo kế hoạch, nghị định trình Chính phủ và hai thông tư ban hành trong tháng 12/2026, chưa thấy văn bản ban hành. Cơ quan soạn: Bộ Nội vụ.
+- Sửa Nghị định 113/2025 hướng dẫn Luật Lưu trữ: Sửa nghị định hướng dẫn theo Luật 52/2026. Phần thông tư đã ban hành là Thông tư 42/2026/TT-BNV. Chưa đọc được nội dung đề xuất cụ thể. Theo kế hoạch trình Chính phủ trong tháng 12/2026, chưa thấy văn bản ban hành. Cơ quan soạn: Bộ Nội vụ.
 
 ## Văn bản và liên kết gốc
 - Nghị định 318/2025/NĐ-CP: Đăng ký lao động và hệ thống thông tin thị trường lao động. Hiệu lực 01/01/2026. https://thuvienphapluat.vn/van-ban/Lao-dong-Tien-luong/Nghi-dinh-318-2025-ND-CP-huong-dan-Luat-Viec-lam-ve-dang-ky-lao-dong-684385.aspx ; https://vanban.chinhphu.vn/?docid=216184&pageid=27160
@@ -46,3 +46,4 @@ Kiểm tra văn bản mới gần nhất: 31/12/2026. Trang tóm tắt để tra
 - Luật Bảo vệ dữ liệu cá nhân 91/2025/QH15: Dữ liệu nhân viên, ứng viên và bệnh nhân. Hiệu lực 01/01/2026. https://thuvienphapluat.vn/van-ban/Bo-may-hanh-chinh/Luat-Bao-ve-du-lieu-ca-nhan-2025-so-91-2025-QH15-625628.aspx ; https://vanban.chinhphu.vn/?docid=214590&pageid=27160
 - Nghị định 356/2025/NĐ-CP: Nhân sự bảo vệ dữ liệu, hồ sơ đánh giá tác động. Hiệu lực 01/01/2026. https://thuvienphapluat.vn/van-ban/Quyen-dan-su/Nghi-dinh-356-2025-ND-CP-huong-dan-Luat-Bao-ve-du-lieu-ca-nhan-687428.aspx ; https://vanban.chinhphu.vn/?docid=216387&pageid=27160
 - Luật Lưu trữ 33/2024/QH15: Quản lý, lưu trữ hồ sơ, tài liệu. Hiệu lực 01/07/2025. Có sửa đổi từ 01/03/2027. https://thuvienphapluat.vn/van-ban/bo-may-hanh-chinh/Luat-Luu-tru-2024-545181.aspx ; https://vanban.chinhphu.vn/?docid=211191&pageid=27160
+- Thông tư 42/2026/TT-BNV: Sửa Thông tư 05/2025 và Thông tư 06/2025 về lưu trữ. Hiệu lực 01/03/2027. Chủ yếu về đọc tài liệu tại lưu trữ lịch sử. https://vanban.chinhphu.vn/?docid=220977&pageid=27160

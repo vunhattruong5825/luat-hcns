@@ -37,6 +37,7 @@ n44:['Nghị định 44/2016/NĐ-CP','Huấn luyện an toàn, kiểm định th
 t07:['Thông tư 07/2016/TT-BLĐTBXH','Đánh giá nguy cơ, tự kiểm tra, báo cáo an toàn hằng năm','2016-07-01','at',0,T+L+'Thong-tu-07-2016-TT-BLDTBXH-to-chuc-thuc-hien-cong-tac-an-toan-ve-sinh-lao-dong-co-so-san-xuat-316910.aspx',v(117746)],
 t27:['Thông tư 27/2026/TT-BNV','Danh mục công việc có yêu cầu nghiêm ngặt về an toàn','2027-01-01','at',1,T+L+'Thong-tu-27-2026-TT-BNV-Danh-muc-cong-viec-co-yeu-cau-nghiem-ngat-an-toan-ve-sinh-lao-dong-729820.aspx',g(220049),'Thay Thông tư 06/2020'],
 t36:['Thông tư 36/2026/TT-BNV','Quy trình kiểm định nồi hơi, bình chịu áp lực và chai chứa khí','2027-02-15','at',2,'',g(220947),'Bãi bỏ Thông tư 17/2021'],
+t38:['Thông tư 38/2026/TT-BNV','Quy trình kiểm định hệ thống khí nén, khí y tế, hơi nước và hệ thống lạnh','2027-02-15','at',2,'',g(221002),'Bãi bỏ Thông tư 08/2021'],
 t58:['Thông tư 58/2026/TT-BYT','Vệ sinh lao động, hồ sơ sức khỏe, sơ cứu','2027-01-15','at',0,T+L+'Thong-tu-58-2026-TT-BYT-quan-ly-ve-sinh-lao-dong-va-suc-khoe-nguoi-lao-dong-736099.aspx',g(220470),'Thay Thông tư 19/2016'],
 t11:['Thông tư 11/2020/TT-BLĐTBXH','Danh mục nghề nặng nhọc, độc hại, nguy hiểm','2021-03-01','at',1,T+L+'Circular-11-2020-TT-BLDTBXH-list-of-arduous-hazardous-and-dangerous-occupations-471610.aspx?tab=1',v(146697),'Đang có dự thảo thay thế'],
 t28:['Thông tư 28/2021/TT-BLĐTBXH','Bồi thường, trợ cấp tai nạn lao động, bệnh nghề nghiệp','2022-03-01','at',0,T+L+'Thong-tu-28-2021-TT-BLDTBXH-huong-dan-Luat-An-toan-ve-sinh-lao-dong-502014.aspx',g(205413),'Được sửa bởi Thông tư 25/2025'],
@@ -61,11 +62,14 @@ t16:['Thông tư 16/2018/TT-BYT','Kiểm soát nhiễm khuẩn','2018-10-01','kb
 q4079:['Quyết định 4079/QĐ-BYT','Hướng dẫn khử khuẩn, tiệt khuẩn dụng cụ và thiết bị y tế','2026-12-28','kb',1,T+Y+'Quyet-dinh-4079-QD-BYT-2026-huong-dan-khu-khuan-tiet-khuan-dung-cu-thiet-bi-y-te-741558.aspx','','Thay Quyết định 3671/QĐ-BYT năm 2012'],
 t20:['Thông tư 20/2021/TT-BYT','Phân loại, thu gom, lưu giữ chất thải y tế','2022-01-10','kb',1,T+M+'Thong-tu-20-2021-TT-BYT-quan-ly-chat-thai-y-te-trong-pham-vi-khuon-vien-co-so-y-te-496061.aspx',v(166211)],
 t46:['Thông tư 46/2026/TT-BYT','Tiêu chuẩn chất lượng cơ bản của cơ sở khám, chữa bệnh không phải bệnh viện','2027-01-01','kb',1,T+Y+'Thong-tu-46-2026-TT-BYT-tieu-chuan-chat-luong-co-ban-doi-voi-co-so-kham-benh-chua-benh-734223.aspx',g(220297)],
+t38y:['Thông tư 38/2024/TT-BYT','Hệ thống thông tin về quản lý hoạt động khám bệnh, chữa bệnh','2027-01-01','kb',1,T+'Cong-nghe-thong-tin/Thong-tu-38-2024-TT-BYT-khai-thac-su-dung-He-thong-thong-tin-ve-quan-ly-hoat-dong-kham-chua-benh-624419.aspx',g(211878)],
+n463:['Nghị định 463/2026/NĐ-CP','Quản lý khí N2O dùng trong y tế và lĩnh vực khác','2027-01-01','kb',1,'',g(220958),'Chỉ áp dụng nếu phòng khám dùng khí N2O'],
 pb:['Luật Phòng bệnh 114/2025/QH15','Phòng, chống dịch bệnh','2026-07-01','kb',1,T+Y+'Luat-Phong-benh-2025-so-114-2025-QH15-658530.aspx',g(216498)],
 n90:['Nghị định 90/2026/NĐ-CP','Xử phạt vi phạm trong lĩnh vực y tế','2026-05-15','kb',1,T+'Vi-pham-hanh-chinh/Nghi-dinh-90-2026-ND-CP-xu-phat-vi-pham-hanh-chinh-trong-linh-vuc-y-te-639959.aspx',g(217386),'Thay Nghị định 117/2020'],
 dl:['Luật Bảo vệ dữ liệu cá nhân 91/2025/QH15','Dữ liệu nhân viên, ứng viên và bệnh nhân','2026-01-01','dl',0,T+'Bo-may-hanh-chinh/Luat-Bao-ve-du-lieu-ca-nhan-2025-so-91-2025-QH15-625628.aspx',g(214590)],
 n356:['Nghị định 356/2025/NĐ-CP','Nhân sự bảo vệ dữ liệu, hồ sơ đánh giá tác động','2026-01-01','dl',0,T+'Quyen-dan-su/Nghi-dinh-356-2025-ND-CP-huong-dan-Luat-Bao-ve-du-lieu-ca-nhan-687428.aspx',g(216387)],
-lt:['Luật Lưu trữ 33/2024/QH15','Quản lý, lưu trữ hồ sơ, tài liệu','2025-07-01','dl',2,T+'bo-may-hanh-chinh/Luat-Luu-tru-2024-545181.aspx',g(211191),'Có sửa đổi từ 01/03/2027']
+lt:['Luật Lưu trữ 33/2024/QH15','Quản lý, lưu trữ hồ sơ, tài liệu','2025-07-01','dl',2,T+'bo-may-hanh-chinh/Luat-Luu-tru-2024-545181.aspx',g(211191),'Có sửa đổi từ 01/03/2027'],
+t42:['Thông tư 42/2026/TT-BNV','Sửa Thông tư 05/2025 và Thông tư 06/2025 về lưu trữ','2027-03-01','dl',2,'',g(220977),'Chủ yếu về đọc tài liệu tại lưu trữ lịch sử']
 };
 const TOP={hs:'Hợp đồng và hồ sơ lao động',hd:'Hợp đồng và thử việc',cn:'Chấm dứt hợp đồng',lu:'Tiền lương',tg:'Giờ làm và nghỉ phép',kl:'Kỷ luật lao động',kn:'Khiếu nại về lao động',nu:'Bảo vệ lao động nữ',ts:'Thai sản',bh:'Bảo hiểm và công đoàn',tx:'Thuế thu nhập cá nhân',at:'An toàn, sức khỏe lao động',pc:'Phòng cháy, chữa cháy',bx:'An toàn bức xạ',kb:'Khám bệnh, chữa bệnh',dl:'Dữ liệu cá nhân',ph:'Mức phạt'};
 /* mảng công việc: [tên, mô tả, chủ đề] */
@@ -169,6 +173,7 @@ const P=[
 ['at','Nghề nặng nhọc, độc hại','Đối chiếu từng vị trí với danh mục để áp dụng đúng phép năm, khám sức khỏe 6 tháng và chế độ BHXH.',1,[['t11','Danh mục',0]]],
 ['at','Bệnh nghề nghiệp','Khám trước khi bố trí việc có yếu tố có hại và khám phát hiện bệnh nghề nghiệp định kỳ. Danh mục bệnh được hưởng BHXH có bệnh do phóng xạ, viêm gan B và viêm gan C.',1,[['t56','Toàn văn',0],['t60','Danh mục',0]],0,1],
 ['at','Kiểm định bình chịu áp lực','Từ 15/02/2027 áp dụng quy trình kiểm định mới cho bình có áp suất làm việc trên 0,7 bar. Kiểm định định kỳ 3 năm một lần, rút còn 2 năm hoặc 1 năm với bình cũ hoặc chứa chất ăn mòn. Giấy chứng nhận đã cấp trước đó được dùng đến hết hạn.',2,[['t36','Điều 3 đến 5 và quy trình I.4',3]],'2027-02-15',1],
+['at','Kiểm định đường ống khí y tế và khí nén','Từ 15/02/2027 áp dụng quy trình kiểm định mới cho hệ thống khí nén, đường ống khí y tế và đường chân không. Với đường ống khí y tế, kiểm định định kỳ 3 năm một lần, hệ thống trên 12 năm là 2 năm, trên 24 năm là 1 năm.',2,[['t38','Điều 3 đến 5 và quy trình II.3',3]],'2027-02-15',1],
 ['at','Sửa Luật An toàn, vệ sinh lao động','Từ 01/03/2027, tai nạn chết người phải khai báo thêm cho Công an cấp xã. Công ty chịu trách nhiệm về chất lượng huấn luyện an toàn.',0,[['l57','Toàn văn',0]],'2027-03-01'],
 
 ['pc','Cơ sở thuộc diện quản lý phòng cháy','Phòng khám từ 2 tầng hoặc từ 50 m² sàn, trụ sở doanh nghiệp từ 2 tầng hoặc từ 100 m² sàn thuộc Phụ lục I. Quy mô từ 3 tầng, hoặc từ 300 m² với phòng khám và 500 m² với trụ sở, thuộc Phụ lục II.',0,[['n105','Phụ lục I, II',0],['n347','Bản sửa đổi',0]],0,1],
@@ -185,6 +190,8 @@ const P=[
 ['kb','Giấy phép hành nghề','Người khám, chữa bệnh phải có giấy phép hành nghề còn hiệu lực. Nộp hồ sơ gia hạn trước khi hết hạn ít nhất 60 ngày, kèm minh chứng cập nhật kiến thức y khoa.',1,[['kb','Toàn văn',0],['n96','Điều 18',18],['t32','Toàn văn',0]]],
 ['kb','Đăng ký hành nghề','Đăng ký người hành nghề trước khi người đó làm việc. Khi người hành nghề nghỉ việc, phòng khám báo cơ quan quản lý trong 3 ngày.',1,[['n96','Điều 27 đến 29',27]],0,1],
 ['kb','Tiêu chuẩn chất lượng cơ bản và tự đánh giá hằng năm','Phòng khám tự đánh giá chất lượng mỗi năm và công khai kết quả tại phòng khám. Từ 01/01/2027 dùng bộ tiêu chuẩn mới gồm cơ sở vật chất, nhân sự, thiết bị y tế và chuyên môn. Chỉ đạt khi mọi tiêu chuẩn áp dụng đều có.',1,[['t46','Điều 2 và Phụ lục',2],['kb','Điều 58',58]],'2027-01-01'],
+['kb','Gửi dữ liệu khám, chữa bệnh lên hệ thống của Bộ Y tế','Từ 01/01/2027, cơ sở khám, chữa bệnh chuẩn hóa và cung cấp dữ liệu hoạt động lên Hệ thống thông tin về quản lý hoạt động khám bệnh, chữa bệnh. Một số nội dung báo cáo định kỳ 6 tháng và 12 tháng. Nên hỏi Sở Y tế về tài khoản và cách gửi.',1,[['t38y','Điều 4',4],['t38y','Điều 10',10]],'2027-01-01',1],
+['kb','Sử dụng khí N2O','Áp dụng nếu phòng khám dùng khí N2O. Phải công bố mục đích sử dụng trước khi mua và chỉ dùng đúng mục đích đó. Theo dõi lượng nhập, dùng và tồn. Báo công an trong 24 giờ nếu bị thất thoát. Cơ sở đang sử dụng có thời gian chuyển tiếp đến 01/07/2027.',1,[['n463','Điều 4',4],['n463','Điều 7',7]],'2027-01-01',1],
 ['kb','Kiểm soát nhiễm khuẩn','Thực hiện khử khuẩn, tiệt khuẩn dụng cụ, vệ sinh tay và phòng ngừa phơi nhiễm cho nhân viên y tế.',1,[['t16','Toàn văn',0]]],
 ['kb','Khử khuẩn, tiệt khuẩn dụng cụ nha khoa','Dụng cụ đưa vào mô mềm hoặc xương phải tiệt khuẩn sau mỗi lần dùng hoặc bỏ. Tay khoan phải làm sạch và tiệt khuẩn giữa các người bệnh. Mỗi chu trình hấp được theo dõi bằng thông số máy và chỉ thị hóa học, chỉ thị sinh học ít nhất hằng tuần.',1,[['q4079','Mục V, VI và VII.2',0]]],
 ['kb','Chất thải y tế','Phân loại tại nơi phát sinh, thu gom, lưu giữ và bàn giao theo từng loại chất thải.',1,[['t20','Toàn văn',0]]],
@@ -248,10 +255,10 @@ const R=[
 ['s','t','se','Không cản trở việc huấn luyện an toàn','Từ 01/03/2027, luật quy định rõ công ty phải tổ chức huấn luyện và không được cản trở người lao động tham gia huấn luyện an toàn.',[['l57','Sửa Điều 7',0]],'2027-03-01']
 ];
 const CH=[
-['2027-01-01',[['Lương tối thiểu Vùng I tăng lên 5.700.000 đồng/tháng và 27.400 đồng/giờ','n399',0],['Áp dụng danh mục mới về công việc có yêu cầu nghiêm ngặt về an toàn, có công việc khám, chữa bệnh','t27',1],['Áp dụng tiêu chuẩn chất lượng cơ bản cho phòng khám và cơ sở không phải bệnh viện','t46',1]]],
+['2027-01-01',[['Lương tối thiểu Vùng I tăng lên 5.700.000 đồng/tháng và 27.400 đồng/giờ','n399',0],['Áp dụng danh mục mới về công việc có yêu cầu nghiêm ngặt về an toàn, có công việc khám, chữa bệnh','t27',1],['Áp dụng tiêu chuẩn chất lượng cơ bản cho phòng khám và cơ sở không phải bệnh viện','t46',1],['Cơ sở khám, chữa bệnh gửi dữ liệu lên hệ thống của Bộ Y tế','t38y',1],['Áp dụng quy định kiểm soát khí N2O dùng trong y tế','n463',1]]],
 ['2027-01-15',[['Áp dụng quy định mới về hồ sơ sức khỏe, người sơ cứu và túi sơ cứu','t58',0]]],
 ['2027-02-01',[['Quỹ tai nạn lao động giảm còn 0,3%, tổng tỷ lệ công ty đóng còn 21,3%','n424',0],['Giờ làm và phép năm riêng cho nhân viên bức xạ. Cơ sở đã có giấy phép được chuyển tiếp 6 tháng','t74',1],['Đào tạo lại an toàn bức xạ 3 năm một lần','t75',1]]],
-['2027-02-15',[['Áp dụng quy trình kiểm định mới cho nồi hơi, bình chịu áp lực và chai chứa khí','t36',2]]],
+['2027-02-15',[['Áp dụng quy trình kiểm định mới cho nồi hơi, bình chịu áp lực và chai chứa khí','t36',2],['Áp dụng quy trình kiểm định mới cho đường ống khí y tế và hệ thống khí nén','t38',2]]],
 ['2027-03-01',[['Đổi cách ghi thông tin hai bên trong hợp đồng lao động','t37',0],['Thêm hai ngày nghỉ hưởng lương là 27/7 và 24/11, tổng cộng 13 ngày một năm','l52',0],['Nộp hồ sơ BHXH trễ phải giải trình, gây thiệt hại phải bồi thường','l53',0],['Đổi quy định khai báo tai nạn lao động chết người và trách nhiệm huấn luyện an toàn','l57',0],['Đổi quy định về giấy phép khám bệnh, chữa bệnh','l54',1],['UBND cấp tỉnh cấp giấy phép X-quang y tế','n450',1]]]
 ];
 const CAL=[
@@ -269,17 +276,18 @@ const CAL=[
 [12,31,'Hoàn tất đăng ký người phụ thuộc của năm tính thuế','Gồm cả hồ sơ chứng minh',0,['n253','Điều 48',48]]
 ];
 /* Ngày kiểm tra văn bản mới gần nhất. Chỉ đổi khi đã đọc được danh sách trên cổng Chính phủ. */
-const CHK='2026-12-31';
+const CHK='2027-01-01';
 /* Dự thảo: chưa phải luật, không đưa vào P, R, DOCS hay CH.
    [mảng, tên, nội dung đề xuất, tình trạng, cơ quan soạn, [[nhãn liên kết, địa chỉ]]] */
 const DR=[
 ['hc','Sửa Nghị định 145/2020 hướng dẫn Bộ luật Lao động','Đề xuất báo cáo sử dụng lao động 6 tháng và hằng năm qua Nền tảng hợp đồng lao động điện tử, gửi Sở Nội vụ. Bản dự thảo tháng 7/2026 chưa thấy đề xuất về làm thêm giờ, kỷ luật hoặc đối thoại.','Đã hết hạn góp ý. Theo Quyết định 2559/QĐ-TTg, Bộ Nội vụ trình Chính phủ trước ngày 15/02/2027','Bộ Nội vụ',[['Trang dự thảo','https://chinhphu.vn/du-thao-vbqppl/du-thao-nghi-dinh-sua-doi-bo-sung-mot-so-dieu-cua-nghi-dinh-so-145-2020-nd-cp-ngay-14-12-2020-q-7877'],['Bản dự thảo','https://datafiles.chinhphu.vn/cpp/files/duthaovbpl/2026/Thang7/2.duthaonghidinh.pdf'],['Kế hoạch ban hành','https://thuvienphapluat.vn/van-ban/Lao-dong-Tien-luong/Quyet-dinh-2559-QD-TTg-2026-Ke-hoach-trien-khai-thi-hanh-Luat-Luu-tru-740581.aspx']]],
-['hc','Sửa Nghị định 113/2025, Thông tư 05/2025 và Thông tư 06/2025 về lưu trữ','Sửa văn bản hướng dẫn Luật Lưu trữ theo Luật 52/2026. Chưa đọc được nội dung đề xuất cụ thể.','Theo kế hoạch, nghị định trình Chính phủ và hai thông tư ban hành trong tháng 12/2026, chưa thấy văn bản ban hành','Bộ Nội vụ',[['Kế hoạch ban hành','https://thuvienphapluat.vn/van-ban/Lao-dong-Tien-luong/Quyet-dinh-2559-QD-TTg-2026-Ke-hoach-trien-khai-thi-hanh-Luat-Luu-tru-740581.aspx']]],
+['hc','Sửa Nghị định 113/2025 hướng dẫn Luật Lưu trữ','Sửa nghị định hướng dẫn theo Luật 52/2026. Phần thông tư đã ban hành là Thông tư 42/2026/TT-BNV. Chưa đọc được nội dung đề xuất cụ thể.','Theo kế hoạch trình Chính phủ trong tháng 12/2026, chưa thấy văn bản ban hành','Bộ Nội vụ',[['Kế hoạch ban hành','https://thuvienphapluat.vn/van-ban/Lao-dong-Tien-luong/Quyet-dinh-2559-QD-TTg-2026-Ke-hoach-trien-khai-thi-hanh-Luat-Luu-tru-740581.aspx']]],
 ['cb','Sửa các nghị định về thuế, có Nghị định 253/2026 về thuế thu nhập cá nhân','Dự thảo sửa Nghị định 320/2025 và một số nghị định thuế khác. Chưa đọc được phần đề xuất cụ thể về thuế thu nhập cá nhân.','Đang lấy ý kiến, đăng ngày 01/12/2026. Bản tổng hợp ý kiến góp ý đăng ngày 29/12/2026','Bộ Tài chính',[['Trang dự thảo','https://chinhphu.vn/du-thao-vbqppl/du-thao-nghi-dinh-sua-doi-bo-sung-mot-so-dieu-cua-nghi-dinh-so-320-2025-nd-cp-quy-dinh-chi-tiet-7970']]],
 ['bx','Sửa Nghị định 188/2025 hướng dẫn Luật Bảo hiểm y tế','Đang bàn về mức hỗ trợ đóng, cắt giảm giấy tờ, dùng dữ liệu điện tử và hợp đồng khám, chữa bệnh bảo hiểm y tế với cơ sở công và tư.','Đang chỉnh lý, theo thông báo ngày 24/11/2026','Bộ Y tế',[['Thư Viện Pháp Luật','https://thuvienphapluat.vn/van-ban/Bo-may-hanh-chinh/Thong-bao-2194-TB-BYT-2026-ket-luan-cuoc-hop-gop-y-du-thao-Nghi-dinh-sua-doi-Nghi-dinh-188-2025-ND-CP-735329.aspx']]]
 ];
 /* Nhật ký, mới nhất ở trên: [ngày, nội dung]. Chỉ ghi ngày có thay đổi. */
 const LOG=[
+['2027-01-01','Bổ sung Thông tư 38/2024/TT-BYT về gửi dữ liệu khám, chữa bệnh, Nghị định 463/2026/NĐ-CP về khí N2O, Thông tư 38/2026/TT-BNV về kiểm định đường ống khí và Thông tư 42/2026/TT-BNV về lưu trữ.'],
 ['2026-12-31','Bổ sung Thông tư 37/2026/TT-BNV về hợp đồng lao động (trước đây là dự thảo), Quyết định 4079/QĐ-BYT về tiệt khuẩn dụng cụ và Thông tư 36/2026/TT-BNV về kiểm định bình chịu áp lực.'],
 ['2026-12-30','Bổ sung Thông tư 46/2026/TT-BYT về tiêu chuẩn chất lượng cơ bản của phòng khám, có hiệu lực từ 01/01/2027.'],
 ['2026-12-29','Thêm mục Biểu mẫu với 6 mẫu hợp đồng, thỏa thuận và cam kết để tải về.'],
