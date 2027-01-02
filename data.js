@@ -60,6 +60,7 @@ t32:['Thông tư 32/2023/TT-BYT','Hành nghề, cập nhật kiến thức y kho
 t25y:['Thông tư 25/2026/TT-BYT','Sửa Thông tư 32/2023','2026-08-15','kb',1,'',g(218704)],
 t16:['Thông tư 16/2018/TT-BYT','Kiểm soát nhiễm khuẩn','2018-10-01','kb',1,T+Y+'Thong-tu-16-2018-TT-BYT-quy-dinh-ve-kiem-soat-nhiem-khuan-trong-co-so-kham-benh-chua-benh-389675.aspx',v(132194)],
 q4079:['Quyết định 4079/QĐ-BYT','Hướng dẫn khử khuẩn, tiệt khuẩn dụng cụ và thiết bị y tế','2026-12-28','kb',1,T+Y+'Quyet-dinh-4079-QD-BYT-2026-huong-dan-khu-khuan-tiet-khuan-dung-cu-thiet-bi-y-te-741558.aspx','','Thay Quyết định 3671/QĐ-BYT năm 2012'],
+q4023:['Quyết định 4023/QĐ-BYT','Thủ tục điều chỉnh giấy phép hoạt động khám, chữa bệnh','2027-01-25','kb',1,T+'Bo-may-hanh-chinh/Quyet-dinh-4023-QD-BYT-2026-cong-bo-thu-tuc-hanh-chinh-sua-doi-linh-vuc-kham-benh-chua-benh-741080.aspx','','Thay Quyết định 966/QĐ-BYT năm 2026'],
 t20:['Thông tư 20/2021/TT-BYT','Phân loại, thu gom, lưu giữ chất thải y tế','2022-01-10','kb',1,T+M+'Thong-tu-20-2021-TT-BYT-quan-ly-chat-thai-y-te-trong-pham-vi-khuon-vien-co-so-y-te-496061.aspx',v(166211)],
 t46:['Thông tư 46/2026/TT-BYT','Tiêu chuẩn chất lượng cơ bản của cơ sở khám, chữa bệnh không phải bệnh viện','2027-01-01','kb',1,T+Y+'Thong-tu-46-2026-TT-BYT-tieu-chuan-chat-luong-co-ban-doi-voi-co-so-kham-benh-chua-benh-734223.aspx',g(220297)],
 t38y:['Thông tư 38/2024/TT-BYT','Hệ thống thông tin về quản lý hoạt động khám bệnh, chữa bệnh','2027-01-01','kb',1,T+'Cong-nghe-thong-tin/Thong-tu-38-2024-TT-BYT-khai-thac-su-dung-He-thong-thong-tin-ve-quan-ly-hoat-dong-kham-chua-benh-624419.aspx',g(211878)],
@@ -188,6 +189,7 @@ const P=[
 ['bx','Cơ quan cấp phép X-quang y tế','Từ 01/03/2027, UBND cấp tỉnh cấp, gia hạn và sửa đổi giấy phép. Giấy phép cũ được dùng đến khi hết hạn.',1,[['n450','Toàn văn',0]],'2027-03-01'],
 
 ['kb','Giấy phép hành nghề','Người khám, chữa bệnh phải có giấy phép hành nghề còn hiệu lực. Nộp hồ sơ gia hạn trước khi hết hạn ít nhất 60 ngày, kèm minh chứng cập nhật kiến thức y khoa.',1,[['kb','Toàn văn',0],['n96','Điều 18',18],['t32','Toàn văn',0]]],
+['kb','Điều chỉnh giấy phép hoạt động phòng khám','Phải làm thủ tục khi đổi giờ làm việc, tên, địa chỉ ghi trên giấy phép, quy mô, phạm vi chuyên môn hoặc danh mục kỹ thuật. Phòng khám tư nhân nộp tại cơ quan y tế cấp tỉnh. Hồ sơ đủ được giải quyết trong 20 ngày nếu không phải thẩm định tại chỗ. Bản thủ tục mới áp dụng từ 25/01/2027.',1,[['n96','Điều 65',65],['n96','Điều 66',66],['q4023','Toàn văn',0]]],
 ['kb','Đăng ký hành nghề','Đăng ký người hành nghề trước khi người đó làm việc. Khi người hành nghề nghỉ việc, phòng khám báo cơ quan quản lý trong 3 ngày.',1,[['n96','Điều 27 đến 29',27]],0,1],
 ['kb','Tiêu chuẩn chất lượng cơ bản và tự đánh giá hằng năm','Phòng khám tự đánh giá chất lượng mỗi năm và công khai kết quả tại phòng khám. Từ 01/01/2027 dùng bộ tiêu chuẩn mới gồm cơ sở vật chất, nhân sự, thiết bị y tế và chuyên môn. Chỉ đạt khi mọi tiêu chuẩn áp dụng đều có.',1,[['t46','Điều 2 và Phụ lục',2],['kb','Điều 58',58]],'2027-01-01'],
 ['kb','Gửi dữ liệu khám, chữa bệnh lên hệ thống của Bộ Y tế','Từ 01/01/2027, cơ sở khám, chữa bệnh chuẩn hóa và cung cấp dữ liệu hoạt động lên Hệ thống thông tin về quản lý hoạt động khám bệnh, chữa bệnh. Một số nội dung báo cáo định kỳ 6 tháng và 12 tháng. Nên hỏi Sở Y tế về tài khoản và cách gửi.',1,[['t38y','Điều 4',4],['t38y','Điều 10',10]],'2027-01-01',1],
@@ -257,6 +259,7 @@ const R=[
 const CH=[
 ['2027-01-01',[['Lương tối thiểu Vùng I tăng lên 5.700.000 đồng/tháng và 27.400 đồng/giờ','n399',0],['Áp dụng danh mục mới về công việc có yêu cầu nghiêm ngặt về an toàn, có công việc khám, chữa bệnh','t27',1],['Áp dụng tiêu chuẩn chất lượng cơ bản cho phòng khám và cơ sở không phải bệnh viện','t46',1],['Cơ sở khám, chữa bệnh gửi dữ liệu lên hệ thống của Bộ Y tế','t38y',1],['Áp dụng quy định kiểm soát khí N2O dùng trong y tế','n463',1]]],
 ['2027-01-15',[['Áp dụng quy định mới về hồ sơ sức khỏe, người sơ cứu và túi sơ cứu','t58',0]]],
+['2027-01-25',[['Áp dụng bản thủ tục mới khi điều chỉnh giấy phép hoạt động phòng khám','q4023',1]]],
 ['2027-02-01',[['Quỹ tai nạn lao động giảm còn 0,3%, tổng tỷ lệ công ty đóng còn 21,3%','n424',0],['Giờ làm và phép năm riêng cho nhân viên bức xạ. Cơ sở đã có giấy phép được chuyển tiếp 6 tháng','t74',1],['Đào tạo lại an toàn bức xạ 3 năm một lần','t75',1]]],
 ['2027-02-15',[['Áp dụng quy trình kiểm định mới cho nồi hơi, bình chịu áp lực và chai chứa khí','t36',2],['Áp dụng quy trình kiểm định mới cho đường ống khí y tế và hệ thống khí nén','t38',2]]],
 ['2027-03-01',[['Đổi cách ghi thông tin hai bên trong hợp đồng lao động','t37',0],['Thêm hai ngày nghỉ hưởng lương là 27/7 và 24/11, tổng cộng 13 ngày một năm','l52',0],['Nộp hồ sơ BHXH trễ phải giải trình, gây thiệt hại phải bồi thường','l53',0],['Đổi quy định khai báo tai nạn lao động chết người và trách nhiệm huấn luyện an toàn','l57',0],['Đổi quy định về giấy phép khám bệnh, chữa bệnh','l54',1],['UBND cấp tỉnh cấp giấy phép X-quang y tế','n450',1]]]
@@ -276,7 +279,7 @@ const CAL=[
 [12,31,'Hoàn tất đăng ký người phụ thuộc của năm tính thuế','Gồm cả hồ sơ chứng minh',0,['n253','Điều 48',48]]
 ];
 /* Ngày kiểm tra văn bản mới gần nhất. Chỉ đổi khi đã đọc được danh sách trên cổng Chính phủ. */
-const CHK='2027-01-01';
+const CHK='2027-01-02';
 /* Dự thảo: chưa phải luật, không đưa vào P, R, DOCS hay CH.
    [mảng, tên, nội dung đề xuất, tình trạng, cơ quan soạn, [[nhãn liên kết, địa chỉ]]] */
 const DR=[
@@ -287,6 +290,7 @@ const DR=[
 ];
 /* Nhật ký, mới nhất ở trên: [ngày, nội dung]. Chỉ ghi ngày có thay đổi. */
 const LOG=[
+['2027-01-02','Bổ sung Quyết định 4023/QĐ-BYT về thủ tục điều chỉnh giấy phép hoạt động phòng khám.'],
 ['2027-01-01','Bổ sung Thông tư 38/2024/TT-BYT về gửi dữ liệu khám, chữa bệnh, Nghị định 463/2026/NĐ-CP về khí N2O, Thông tư 38/2026/TT-BNV về kiểm định đường ống khí và Thông tư 42/2026/TT-BNV về lưu trữ.'],
 ['2026-12-31','Bổ sung Thông tư 37/2026/TT-BNV về hợp đồng lao động (trước đây là dự thảo), Quyết định 4079/QĐ-BYT về tiệt khuẩn dụng cụ và Thông tư 36/2026/TT-BNV về kiểm định bình chịu áp lực.'],
 ['2026-12-30','Bổ sung Thông tư 46/2026/TT-BYT về tiêu chuẩn chất lượng cơ bản của phòng khám, có hiệu lực từ 01/01/2027.'],
